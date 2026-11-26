@@ -45,19 +45,8 @@ qna: false
     - 역할·맥락·지시·출력 형식 등 AI로부터 원하는 품질의 답변을 이끌어내는 핵심 질문 설계 공식을 학습합니다.
         - [프롬프트 엔지니어링 개요](/materials/S03-05-04-01_01-PromptEngineeringOverview)
         - [프롬프트 설계 기초](/materials/S03-05-04-02_01-PromptDesignBasic)
-
-
-- [(실습/시연) 문서 작성과 정보 정리]()
+- [(실습/시연) 문서 작성과 정보 정리](/materials/S03-05-01-03_01-InfoDocuWorks)
     - 프롬프트 공식을 적용해 회의록 요약, 보고서 초안 작성, 핵심 정보 구조화 과정을 라이브 시연으로 확인합니다.
-        - [LLM 기반의 데이터 생성 및 전처리](/materials/S03-05-04-03_01-DataGenerationPreprocessing)
-        - [시나리오 기반 프롬프트 작성](/materials/S03-05-04-04_01-ScenarioBasedPrompts)
-        - [프롬프트 심화: 텍스트 생성](/materials/S03-05-04-05_01-AdvTextGeneration)
-        - [프롬프트 심화: 데이터 분석 요약](/materials/S03-05-04-06_01-AdvDataAnalysis)
-        - [프롬프트 심화: 사용자 맞춤형 프롬프트 설계](/materials/S03-05-04-07_01-AdvCustomPrompts)
-        - [프롬프트 심화: GPT 응용 서비스 설계](/materials/S03-05-04-08_01-AdvGptService)
-        - [프롬프트 심화: 응용 프로젝트](/materials/S03-05-04-09_01-AdvProjects)
-        - [연구계획서 작성을 위한 프롬프트 설계](/materials/S11-02-01-03_01-PromptDesignForResearchPlan)
-        - [check 5](/materials/S11_BizAutomation/02_PlanningDocs/LangChain-RAG_03_Prompt_Template.ipynb){: target="_blank"}
 - [기업 보안 가이드라인 (데이터 마스킹과 사내 데이터 입력 주의사항)](/materials/S03-09-05-01_01-AiEnterpriseSecurity)
     - 사내 기밀(도면, 원가, 거래처 등) 유출을 막기 위한 입력 금지 기준과 민감 정보 마스킹(익명화) 요령을 숙지합니다.
 
@@ -79,6 +68,17 @@ qna: false
     - 단순 질의응답을 수행하는 챗봇과 스스로 도구를 활용해 업무를 처리하는 AI 에이전트의 차이를 이해하고 실제 자동화 사례를 살펴봅니다.
 - [업무 적용 및 종합 사례: ]()
     - 제조기업 사무 현장의 복합적인 업무 시나리오를 바탕으로, 앞서 배운 AI 기술을 통합 적용하는 전체 흐름을 정리합니다.
+
+
+- [LLM 기반의 데이터 생성 및 전처리](/materials/S03-05-04-03_01-DataGenerationPreprocessing)
+- [시나리오 기반 프롬프트 작성](/materials/S03-05-04-04_01-ScenarioBasedPrompts)
+- [프롬프트 심화: 텍스트 생성](/materials/S03-05-04-05_01-AdvTextGeneration)
+- [프롬프트 심화: 데이터 분석 요약](/materials/S03-05-04-06_01-AdvDataAnalysis)
+- [프롬프트 심화: 사용자 맞춤형 프롬프트 설계](/materials/S03-05-04-07_01-AdvCustomPrompts)
+- [프롬프트 심화: GPT 응용 서비스 설계](/materials/S03-05-04-08_01-AdvGptService)
+- [프롬프트 심화: 응용 프로젝트](/materials/S03-05-04-09_01-AdvProjects)
+- [연구계획서 작성을 위한 프롬프트 설계](/materials/S11-02-01-03_01-PromptDesignForResearchPlan)
+- [check 5](/materials/S11_BizAutomation/02_PlanningDocs/LangChain-RAG_03_Prompt_Template.ipynb){: target="_blank"}
 
 <br>
 
