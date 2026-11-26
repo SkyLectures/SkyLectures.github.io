@@ -1,9 +1,22 @@
 ---
 layout: page
 title:  "생성형 AI: 텍스트 생성 실습"
-date:   2025-03-01 10:00:00 +0900
+subtitle: 
 permalink: /materials/S03-06-04-01_01-TextGeneration
-categories: materials
+description: 
+categories:
+    - materials
+    - AI
+tags:
+    - 생성형AI
+    - GenAI
+    - Generative AI
+related_posts:
+    - /materials/S03-06-01-01_01-GenAiOverview
+    - /materials/S03-06-02-01_01-GenAiPrinciple
+    - /materials/S03-06-03-01_01-GenAiUseCases
+qna: true
 ---
 * toc
-{:toc .large-only .toc-sticky:true}
+{:toc}
+

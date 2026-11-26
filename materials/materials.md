@@ -12,7 +12,7 @@ qna: false
 {:toc}
 
 
-# 파이썬
+# S01. Python
 
 <div class="split-content">
 <div class="split-content-element" markdown="1">
@@ -112,7 +112,7 @@ qna: false
 
 <br>
 
-# 데이터 분석
+# S02. 데이터 분석/데이터 과학
 
 <div class="split-content">
 <div class="split-content-element" markdown="1">
@@ -185,7 +185,7 @@ qna: false
 
 <br>
 
-# 인공지능 (AI)
+# S03. 인공지능 (AI)
 
 <div class="split-content">
 <div class="split-content-element" markdown="1">
@@ -211,12 +211,10 @@ qna: false
 <span class="split-content-title-blue">딥러닝</span>
 - [딥러닝 개요]
 - 딥러닝 모델 기초
-    - [DNN 모델 / 실습]
-    - [CNN 모델 / 실습]
-    - [RNN 모델 / 실습]
-    - [LSTM 모델 / 실습]
-    - [DNN + CNN 모델 실습]
-    - [YOLO 모델 / 실습]
+    - [DNN 모델 개요] / [DNN 모델 실습]
+    - [CNN 모델 개요] / [CNN 모델 실습]
+    - [RNN 모델 개요] / [RNN 모델 실습]
+    - [LSTM 모델 개요] / [LSTM 모델 실습]
 - 딥러닝 모델 활용 기술
     - 전이학습
         - [전이학습 개요 / 실습]
@@ -235,6 +233,8 @@ qna: false
 - [엣지 검출 및 기하학적 변환]
 - [특징점 검출 및 추적 기초]
 - [라즈베리파이-카메라 실시간 영상 처리]
+- [YOLO 모델 개요] / [YOLO 모델 실습]
+
 </div>
 </div>
 
@@ -303,23 +303,26 @@ qna: false
 <div class="split-content">
 <div class="split-content-element" markdown="1">
 <span class="split-content-title-blue">생성형 AI</span>
-1. [생성형 AI 개요]
-2. [생성형 AI 작동 원리]
-3. [생성형 AI 활용사례]
-4. [텍스트 생성 실습]
+- [생성형 AI 개요](/materials/S03-06-01-01_01-GenAiOverview)
+- [생성형 AI 작동 원리](/materials/S03-06-02-01_01-GenAiPrinciple)
+- [생성형 AI 활용사례](/materials/S03-06-03-01_01-GenAiUseCases)
+- [텍스트 생성 실습](/materials/S03-06-04-01_01-TextGeneration)
 </div>
 <div class="split-content-element" markdown="1">
 <span class="split-content-title-green">강화학습</span>
-1. [강화학습 개요]
-2. [강화학습 모델]
-3. [강화학습 실습]
+- [강화학습 개요]
+- [강화학습 모델]
+- [강화학습 실습]
 </div>
 <div class="split-content-element" markdown="1">
-<span class="split-content-title-blue">AI 윤리</span>
-- [AI 윤리 개요]
-- [AI 윤리와 전통 윤리]
-- [인공지능의 사회적 문제]
-- [인공지능과 규제]
+<span class="split-content-title-blue">AI 윤리/보안</span>
+- AI 윤리
+    - [AI 윤리 개요]
+    - [AI 윤리와 전통 윤리]
+    - [인공지능의 사회적 문제]
+    - [인공지능과 규제]
+- AI 기업 보안
+
 </div>
 </div>
 

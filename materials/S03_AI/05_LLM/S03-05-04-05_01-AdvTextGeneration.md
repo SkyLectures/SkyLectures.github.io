@@ -2,11 +2,30 @@
 layout: page
 title:  "프롬프트 심화: 텍스트 생성"
 date:   2025-03-01 10:00:00 +0900
-permalink: /materials/S03-05-04-04_01-AdvTextGeneration
-categories: materials
+permalink: /materials/S03-05-04-05_01-AdvTextGeneration
+description: 
+categories:
+    - materials
+tags:
+    - AI
+    - LLM
+    - Prompt Engineering
+related_posts:
+  - /materials/S03-05-04-01_01-PromptEngineeringOverview
+  - /materials/S03-05-04-02_01-PromptDesignBasic
+  - /materials/S03-05-04-03_01-DataGenerationPreprocessing
+  - /materials/S03-05-04-04_01-ScenarioBasedPrompts
+  - /materials/S03-05-04-06_01-AdvDataAnalysis
+  - /materials/S03-05-04-07_01-AdvCustomPrompts
+  - /materials/S03-05-04-08_01-AdvGptService
+  - /materials/S03-05-04-09_01-AdvProjects
+
+qna: false
 ---
 * toc
-{:toc .large-only .toc-sticky:true}
+{:toc}
+
+
 
 
 - GPT-3.5 Turbo는 단순히 텍스트를 생성하는 것을 넘어, 복잡한 맥락을 이해하고 다양한 스타일과 목적에 맞춰 심도 있는 결과물을 만들어낼 수 있음

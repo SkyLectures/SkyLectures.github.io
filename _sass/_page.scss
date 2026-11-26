@@ -28,14 +28,14 @@
         border-spacing: 0;
         margin: 1rem 0;
         padding: 0;
-        font-size: 0.85rem;
+        font-size: 0.9rem;
         line-height: 1.6;
         word-break: break-word;
         caption-side: bottom;
 
         /* 기본 셀 패딩 및 테두리 초기화 */
         th, td {
-            padding: 0.5em 0.75em;
+            padding: 0.5em 1.25em 0.5em 0.75em;
             border: 1px solid lightgray;
             text-align: center;
         }
@@ -43,7 +43,7 @@
         /* 최상단 헤더 */
         thead th {
             background-color: #b4bbe4;
-            font-size: 0.9rem;
+            font-size: 0.95rem;
             font-weight: bold;
             color: #000;
         }

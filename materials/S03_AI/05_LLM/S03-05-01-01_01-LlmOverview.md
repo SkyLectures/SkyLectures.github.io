@@ -51,6 +51,7 @@ categories: materials
 
                 <div class="insert-image" style="text-align: left;">
                     <img src="/materials/S03_AI/images/S03-05-01-01_01-001.png" style="width: 50%;">
+                    <span class="caption">(Source: https://www.jeremyjordan.me/transformer-architecture/)</span>
                 </div>
 
         - 트랜스포머 디코더 (GPT 계열)
@@ -339,3 +340,9 @@ categories: materials
 
 - 사회적 영향력 증대
     - LLM은 우리의 일상생활, 산업, 과학 연구 등 다양한 분야에서 더욱 중요한 역할을 수행하며 큰 변화를 가져올 것임
+
+
+
+
+
+
