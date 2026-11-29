@@ -1,6 +1,6 @@
 ---
 layout: page
-title:  "LangChain: Ollama 사용해 보기"
+title:  "Ollama 사용해 보기"
 date:   2025-04-01 09:00:00 +0900
 permalink: /materials/S03-05-03-03_01-OllamaBasic
 categories: materials
