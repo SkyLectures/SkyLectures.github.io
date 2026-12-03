@@ -26,7 +26,7 @@ qna: false
 
 <div class="split-content" style="margin: -15px 0px 0px 0px;">
 <div class="split-content-left" markdown="1">
-- <img src="/assets/icons/icon-ready-green.svg"> [(12.01~12.04) 사무자동화 AI 리터러시 + 예지보전 제조AI 기초 교육(30H)](/lectlog/2026-12-01-HRDK_AiLiteracyManufaturingAi)
+- <img src="/assets/icons/icon-progressing-blue.svg"> [(12.01~12.04) 사무자동화 AI 리터러시 + 예지보전 제조AI 기초 교육(30H)](/lectlog/2026-12-01-HRDK_AiLiteracyManufaturingAi)
 </div>
 
 <div class="split-content-right" markdown="1">
