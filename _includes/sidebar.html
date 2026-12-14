@@ -1,18 +1,52 @@
+{% assign home_path = "/kr/" %}
+{% assign url = page.url | default: home_path %}
+{% assign p4 = url | slice: 0, 4 %}
+
+{% assign current_lang = "kr" %}
+{% if p4 == "/jp/" %}{% assign current_lang = "jp" %}
+{% elsif p4 == "/en/" %}{% assign current_lang = "en" %}
+{% endif %}
+
+{% assign target_subpath = "/" %}
+{% if p4 == "/kr/" or p4 == "/jp/" or p4 == "/en/" %}
+    {% assign rest = url | slice: 3, 9999 %}
+    {% if rest != "" %}{% assign target_subpath = rest %}{% endif %}
+{% endif %}
+
+{% if target_subpath == "/" and p4 != "/kr/" and p4 != "/jp/" and p4 != "/en/" %}
+  {% assign kr_href = home_path %}
+  {% assign jp_href = "/jp/" %}
+  {% assign en_href = "/en/" %}
+{% else %}
+  {% assign kr_href = "/kr" | append: target_subpath %}
+  {% assign jp_href = "/jp" | append: target_subpath %}
+  {% assign en_href = "/en" | append: target_subpath %}
+{% endif %}
+
+<nav class="lang-switcher" aria-label="Language switcher">
+  <a href="/kr{{ target_subpath }}" class="lang-btn {% if current_lang == 'kr' %}is-active{% endif %}"
+     {% if current_lang == 'kr' %}aria-current="true"{% endif %}>한국어</a>
+  <a href="/jp{{ target_subpath }}" class="lang-btn {% if current_lang == 'jp' %}is-active{% endif %}"
+     {% if current_lang == 'jp' %}aria-current="true"{% endif %}>日本語</a>
+  <a href="/en{{ target_subpath }}" class="lang-btn {% if current_lang == 'en' %}is-active{% endif %}"
+     {% if current_lang == 'en' %}aria-current="true"{% endif %}>English</a>
+</nav>
+
 <div>
     <div class="sidebar-about"> 
-        <a class="no-hover" href="/" tabindex="-1"><img src="/assets/images/SkyLectureLogo.png" class="avatar" alt="Sky Lectures" width="200" height="144" loading="lazy"></a>
+        <a class="no-hover" href="/{{ current_lang }}/" tabindex="-1"><img src="/assets/images/skylectures_logo3.png" class="avatar" alt="Sky Lectures" loading="lazy"></a><br>
         <!--<a class="sidebar-title" href="/"><h2>Sky Lectures</h2></a>-->
     </div>
     <nav> 
         <ul>
-            <li><a href="/about/" class="sidebar-nav-item" style="margin-bottom: 2.5rem;">Instructor Profile</a></li>
+            <li><a href="/{{ current_lang }}/about/" class="sidebar-nav-item" style="margin-bottom: 2.5rem;">Instructor Profile</a></li>
         </ul>
     </nav>
     <nav> 
         <ul>
-            <li><a href="/lectlog/" class="sidebar-nav-item">Lecture History</a></li>
-            <li><a href="/curriculums/" class="sidebar-nav-item">Curriculums</a></li>
-            <li><a href="/materials/" class="sidebar-nav-item" style="margin-bottom: 2.5rem;">Learning Materials</a></li>
+            <li><a href="/{{ current_lang }}/history/" class="sidebar-nav-item">Lecture History</a></li>
+            <li><a href="/{{ current_lang }}/curriculum/" class="sidebar-nav-item">Curriculum</a></li>
+            <li><a href="/{{ current_lang }}/materials/" class="sidebar-nav-item" style="margin-bottom: 2.5rem;">Learning Materials</a></li>
         </ul>
     </nav>
     <nav> 

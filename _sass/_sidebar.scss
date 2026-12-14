@@ -1,9 +1,9 @@
 @import "variables";
 
 .sidebar {
-    text-align: center;
-    color: rgba(255, 255, 255, .75);
-    background-image: url('/assets/images/sidebar-bg.jpg');
+    text-align: left;
+    color: rgba(0, 0, 0, .75);
+    background-image: url('/assets/images/sidebar_bg.jpg');
     background-size: auto 100vh;
     background-position: left top;
     background-repeat: no-repeat;
@@ -11,7 +11,7 @@
 
     // 기본 링크 스타일
     a {
-        color: #fff;
+        color: #000;
         border-bottom-color: rgba(255, 255, 255, 0.2);
         text-decoration-color: rgba(255, 255, 255, 0.2);
     }
@@ -21,7 +21,7 @@
         ul {
             list-style: none;
             padding-left: 0;
-            margin: 0;
+            margin: 1.5rem 0rem 0rem 2rem;
 
             li {
                 margin-bottom: 0.5rem;
@@ -32,13 +32,13 @@
 
 // 사이드바의 프로필 및 타이틀 영역
 .sidebar-about {
-    padding: 2rem 1rem;
+    padding: 0rem 1rem;
 
     .avatar {
-        margin-top: 2rem;
-        margin-bottom: 1.5rem;
-        width: 7rem;
-        height: 7rem;
+        margin-top: 0rem;
+        margin-bottom: 0.5rem;
+        width: 14rem;
+        height: 10.5rem;
         border-radius: 0%;
         overflow: hidden;
         display: inline-block;
@@ -76,4 +76,51 @@
     font-size: 1.08rem;
     line-height: 1.6;
     display: block;
+}
+
+// 언어선택 내비게이션 메뉴 설정
+.lang-switcher {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.35rem;
+  margin: 0.75rem 0 1.25rem;
+  font-size: 0.85rem;
+  line-height: 1;
+
+  .lang-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0.25rem 0.55rem;
+    border-radius: 4px;
+    color: #475569;
+    font-weight: 500;
+    text-decoration: none;
+    border-bottom: none;
+    transition: background-color 0.15s ease, color 0.15s ease;
+
+    &:hover {
+      color: #0f172a;
+      background-color: #e2e8f0;
+    }
+
+    &:focus-visible {
+      outline: 2px solid #2563eb;
+      outline-offset: 2px;
+    }
+
+    &.is-active {
+      font-weight: 700;
+      color: #ffffff;
+      background-color: #2563eb;
+      pointer-events: none;
+    }
+  }
+
+  .lang-sep {
+    color: #cbd5e1;
+    font-size: 0.75rem;
+    user-select: none;
+  }
 }

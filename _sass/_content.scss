@@ -308,6 +308,22 @@ blockquote {
         background-color: #e7f8e9;
     }        
 
+    &.purple-quote {
+        border: 1px solid #c58ae0;
+        border-left: 5px solid #c58ae0;
+        border-right: 5px solid #744a88;
+        border-bottom: 2px solid #744a88;
+        background-color: #edddf5;
+    }        
+
+    &.brown-quote {
+        border: 1px solid #c99a5c;
+        border-left: 5px solid #c99a5c;
+        border-right: 5px solid #8f5d1b;
+        border-bottom: 2px solid #8f5d1b;
+        background-color: #faeddd;
+    }        
+
     &.notice-quote {
         border: 1px solid lightgray;
         border-left: 5px solid lightgray;
@@ -446,4 +462,187 @@ blockquote {
     .content {
         padding: 1.5rem 1rem; // 모바일에서는 위아래 간격 위주로 설정
     }
+}
+
+.free-container {
+    max-width: 100%;
+    margin: 2em 1em 2em 1em;
+
+    .header-text {
+        display: block;
+        text-align: left;
+        font-size: 2rem;
+        font-weight: bold;
+        line-height: 36px;
+        color: #000;
+        margin: 4px 10px 0px 10px;
+    }
+
+    img {
+        display: block;
+        text-align: left;
+        width: 100%;
+        height: auto;
+        margin: 0 auto;
+    }
+}
+
+/* ==========================================================================
+   문자열 버튼(.str-btn) 공통 및 변형 스타일
+   ========================================================================== */
+
+.str-btn {
+    /* 기본 색상 변수 (블루 기준) */
+    --btn-bg: #cddaf5;
+    --btn-border: #6787ca;
+    --btn-color: #4d59c2;
+    --btn-hover-bg: #1d4ed8;
+    --btn-hover-border: #1d4ed8;
+    --btn-hover-color: var(--btn-color);
+    --btn-active-bg: #1e40af;
+    --btn-focus-ring: #93c5fd;
+
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 8px 12px;
+    font-size: 14px;
+    font-weight: 600;
+    line-height: 1;
+    color: var(--btn-color);
+    background-color: var(--btn-bg);
+    border: 1px solid var(--btn-border);
+    border-radius: 6px;
+    text-decoration: none; /* <a> 태그 밑줄 제거 */
+    cursor: pointer;
+    user-select: none; /* 텍스트 드래그 방지 */
+    transition: background-color 0.15s ease, border-color 0.15s ease, color 0.15s ease, transform 0.1s ease, box-shadow 0.15s ease;
+}
+
+.str-btn:hover {
+    color: var(--btn-hover-color);
+    background-color: var(--btn-hover-bg);
+    border-color: var(--btn-hover-border);
+}
+
+.str-btn:active {
+    transform: translateY(1px);
+    background-color: var(--btn-active-bg);
+}
+
+.str-btn:focus-visible {
+    outline: 3px solid var(--btn-focus-ring);
+    outline-offset: 2px;
+}
+
+/* --------------------------------------------------------------------------
+   형태 변형 (Outline / Disabled)
+   -------------------------------------------------------------------------- */
+
+/* 외곽선 스타일 변형 */
+.str-btn--outline {
+    --btn-outline-color: #2563eb;
+    --btn-outline-hover-bg: #2563eb;
+    --btn-outline-hover-color: #ffffff;
+
+    color: var(--btn-outline-color);
+    background-color: transparent;
+    border-color: var(--btn-outline-color);
+}
+
+.str-btn--outline:hover {
+    color: var(--btn-outline-hover-color);
+    background-color: var(--btn-outline-hover-bg);
+    border-color: var(--btn-outline-hover-bg);
+}
+
+/* 비활성화 스타일 변형 */
+.str-btn--disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+    pointer-events: none;
+}
+
+/* --------------------------------------------------------------------------
+   색상 변형 (4가지 테마)
+   -------------------------------------------------------------------------- */
+
+/* 1. 블루 (기본값) */
+.str-btn--blue {
+    --btn-bg: #cddaf5;
+    --btn-border: #6787ca;
+    --btn-color: #4d59c2;
+    --btn-hover-bg: #1d4ed8;
+    --btn-hover-border: #1d4ed8;
+    --btn-hover-color: #ffffff;
+    --btn-active-bg: #1e40af;
+    --btn-outline-color: #2563eb;
+    --btn-outline-hover-bg: #2563eb;
+}
+
+/* 2. 민트/틸 */
+.str-btn--mint {
+    --btn-bg: #c9f0dc;
+    --btn-border: #2e9972;
+    --btn-color: #065f46;
+    --btn-hover-bg: #059669;
+    --btn-hover-border: #059669;
+    --btn-hover-color: #ffffff;
+    --btn-active-bg: #047857;
+    --btn-outline-color: #059669;
+    --btn-outline-hover-bg: #059669;
+}
+
+/* 3. 코랄/로즈 */
+.str-btn--coral {
+    --btn-bg: #ffe4e6;
+    --btn-border: #fb7185;
+    --btn-color: #9f1239;
+    --btn-hover-bg: #e11d48;
+    --btn-hover-border: #e11d48;
+    --btn-hover-color: #ffffff;
+    --btn-active-bg: #be123c;
+    --btn-outline-color: #e11d48;
+    --btn-outline-hover-bg: #e11d48;
+}
+
+/* 4. 앰버/옐로우 */
+.str-btn--amber {
+    --btn-bg: #fef3c7;
+    --btn-border: #f59e0b;
+    --btn-color: #92400e;
+    --btn-hover-bg: #d97706;
+    --btn-hover-border: #d97706;
+    --btn-hover-color: #ffffff;
+    --btn-active-bg: #b45309;
+    --btn-outline-color: #d97706;
+    --btn-outline-hover-bg: #d97706;
+}
+
+/* ==========================================================================
+   관련 글(recommended_posts) 목록용 CSS
+   ========================================================================== */
+
+.related-posts {
+  margin-top: 2rem;
+}
+
+.related-posts__list {
+  margin: 0.5rem 0 0;
+  padding: 0.4rem 1.2rem 0.4rem 2.2rem;
+  background-color: #fffaf3;
+  border-left: 4px solid #c99a5c;
+  border-radius: 4px;
+  line-height: 1.8;
+}
+
+.related-posts__list a {
+  text-decoration: none;
+  color: #553103;
+  font-weight: 500;
+}
+
+.related-posts__list a span {
+  font-weight: normal;
+  color: #8f5d1b;
 }
