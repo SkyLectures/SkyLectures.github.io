@@ -51,22 +51,23 @@ qna: false
 
 ### 2026年 講義・メンタリング日程
 
-<div class="split-content" style="margin: -15px 0px 0px 0px;">
-<div class="split-content-left" markdown="1">
-
+<div class="split-content">
+<div class="split-content-element" markdown="1">
+<span class="split-content-title-green">準備 / 進行中</span>
 </div>
 
-<div class="split-content-right" markdown="1">
-- <img src="/assets/icons/icon-complete-red.svg"> [(12.01~12.04) オフィス自動化AIリテラシー＋予知保全・製造AI基礎教育(30H)](/jp/history/2026-12-01-HRDK_AiLiteracyManufaturingAi)
-- <img src="/assets/icons/icon-complete-red.svg"> [(11.09~11.11) 製造産業とAIの活用：一般第6回(21H)](/jp/history/2026-11-09-KPC_ManufaturingAi)
-- <img src="/assets/icons/icon-complete-red.svg"> [(10.26~10.28) 事業再編に向けたAI転換戦略および課題発掘 第2回(18H)](/jp/history/2026-10-26-KPC_ManufaturingAi)
-- <img src="/assets/icons/icon-complete-red.svg"> [(10.12~10.14) 事業再編に向けたAI転換戦略および課題発掘 第1回(18H)](/jp/history/2026-10-12-KPC_ManufaturingAi)
-- <img src="/assets/icons/icon-complete-red.svg"> [(09.07~09.09) 製造産業とAIの活用：一般第4回(21H)](/jp/history/2026-09-07-KPC_ManufaturingAi)
-- <img src="/assets/icons/icon-complete-red.svg"> (08.27/28, 09.14) SSAFY 第15期 専門家メンタリング(14H)
-- <img src="/assets/icons/icon-complete-red.svg"> [(07.27~07.29) 製造産業とAIの活用：一般第2回(21H)](/jp/history/2026-07-27-KPC_ManufaturingAi)
+<div class="split-content-element" markdown="1">
+<span class="split-content-title-blue">完了</span>
+- <img src="/assets/icons/icon-complete-red.svg"> [(12.01~04) オフィス自動化AIリテラシー + 製造AI基礎教育(30H)](/jp/history/2026-12-01-HRDK_AiLiteracyManufaturingAi)
+- <img src="/assets/icons/icon-complete-red.svg"> [(11.09~11) 製造産業とAIの活用：一般第6回(21H)](/jp/history/2026-11-09-KPC_ManufaturingAi)
+- <img src="/assets/icons/icon-complete-red.svg"> [(10.26~28) 事業再編に向けたAI転換戦略 + 課題発掘 第2回(18H)](/jp/history/2026-10-26-KPC_ManufaturingAi)
+- <img src="/assets/icons/icon-complete-red.svg"> [(10.12~14) 事業再編に向けたAI転換戦略 + 課題発掘 第1回(18H)](/jp/history/2026-10-12-KPC_ManufaturingAi)
+- <img src="/assets/icons/icon-complete-red.svg"> [(09.07~09) 製造産業とAIの活用：一般第4回(21H)](/jp/history/2026-09-07-KPC_ManufaturingAi)
+- <img src="/assets/icons/icon-complete-red.svg"> (08.27~28, 09.14) SSAFY 第15期 専門家メンタリング(14H)
+- <img src="/assets/icons/icon-complete-red.svg"> [(07.27~29) 製造産業とAIの活用：一般第2回(21H)](/jp/history/2026-07-27-KPC_ManufaturingAi)
 - <img src="/assets/icons/icon-complete-red.svg"> [(05.20~07.16) データエンジニアリングコース(160H)](/jp/history/2026-05-18-ITC_DataEngineering)
 - <img src="/assets/icons/icon-complete-red.svg"> [(04.14~05.15) 生成AI活用開発者育成および就職コース(164H)](/jp/history/2026-04-14-IPA_GenAI)
-- <img src="/assets/icons/icon-complete-red.svg"> (03.10/11/18) SSAFY 第14期 専門家メンタリング(14H)
+- <img src="/assets/icons/icon-complete-red.svg"> (03.10~11, 03.18) SSAFY 第14期 専門家メンタリング(14H)
 - <img src="/assets/icons/icon-complete-red.svg"> [(01.08) AIツールを活用したスマートワーク実務コース（初・中級）：オンライン(4H)](/jp/history/2026-01-08-IPA_RISE_AI_Tech_02)
 - <img src="/assets/icons/icon-complete-red.svg"> [(01.06) AIを活用した研究計画書・企画書・報告書作成の実践コース（中級）：オンライン(4H)](/jp/history/2026-01-06-IPA_RISE_AI_Tech_01)
 </div>

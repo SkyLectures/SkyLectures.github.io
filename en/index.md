@@ -51,21 +51,23 @@ qna: false
 
 ### 2026 Lecture/Mentoring Schedule
 
-<div class="split-content" style="margin: -15px 0px 0px 0px;">
-<div class="split-content-left" markdown="1">
+<div class="split-content">
+<div class="split-content-element" markdown="1">
+<span class="split-content-title-green">Preparing / In Progress</span>
 </div>
 
-<div class="split-content-right" markdown="1">
-- <img src="/assets/icons/icon-complete-red.svg"> [(12.01~12.04) Office Automation AI Literacy + Predictive Maintenance & Manufacturing AI Fundamentals(30H)](/en/history/2026-12-01-HRDK_AiLiteracyManufaturingAi)
-- <img src="/assets/icons/icon-complete-red.svg"> [(11.09~11.11) AI Applications in the Manufacturing Industry: General Session 6(21H)](/en/history/2026-11-09-KPC_ManufaturingAi)
-- <img src="/assets/icons/icon-complete-red.svg"> [(10.26~10.28) AI Transformation Strategy & Use-Case Identification for Business Restructuring: Session 2(18H)](/en/history/2026-10-26-KPC_ManufaturingAi)
-- <img src="/assets/icons/icon-complete-red.svg"> [(10.12~10.14) AI Transformation Strategy & Use-Case Identification for Business Restructuring: Session 1(18H)](/en/history/2026-10-12-KPC_ManufaturingAi)
-- <img src="/assets/icons/icon-complete-red.svg"> [(09.07~09.09) AI Applications in the Manufacturing Industry: General Session 4(21H)](/en/history/2026-09-07-KPC_ManufaturingAi)
-- <img src="/assets/icons/icon-complete-red.svg"> (08.27/28, 09.14) SSAFY 15th Cohort Expert Mentoring(14H)
-- <img src="/assets/icons/icon-complete-red.svg"> [(07.27~07.29) AI Applications in the Manufacturing Industry: General Session 2(21H)](/en/history/2026-07-27-KPC_ManufaturingAi)
+<div class="split-content-element" markdown="1">
+<span class="split-content-title-blue">Completed</span>
+- <img src="/assets/icons/icon-complete-red.svg"> [(12.01~04) Office Automation AI Literacy + Manufacturing AI Fundamentals(30H)](/en/history/2026-12-01-HRDK_AiLiteracyManufaturingAi)
+- <img src="/assets/icons/icon-complete-red.svg"> [(11.09~11) AI Applications in the Manufacturing Industry: General Session 6(21H)](/en/history/2026-11-09-KPC_ManufaturingAi)
+- <img src="/assets/icons/icon-complete-red.svg"> [(10.26~28) AI Transformation Strategy & Use-Case Identification for Business Restructuring: Session 2(18H)](/en/history/2026-10-26-KPC_ManufaturingAi)
+- <img src="/assets/icons/icon-complete-red.svg"> [(10.12~14) AI Transformation Strategy & Use-Case Identification for Business Restructuring: Session 1(18H)](/en/history/2026-10-12-KPC_ManufaturingAi)
+- <img src="/assets/icons/icon-complete-red.svg"> [(09.07~09) AI Applications in the Manufacturing Industry: General Session 4(21H)](/en/history/2026-09-07-KPC_ManufaturingAi)
+- <img src="/assets/icons/icon-complete-red.svg"> (08.27~28, 09.14) SSAFY 15th Cohort Expert Mentoring(14H)
+- <img src="/assets/icons/icon-complete-red.svg"> [(07.27~29) AI Applications in the Manufacturing Industry: General Session 2(21H)](/en/history/2026-07-27-KPC_ManufaturingAi)
 - <img src="/assets/icons/icon-complete-red.svg"> [(05.20~07.16) Data Engineering Course(160H)](/lectlog/2026-05-18-ITC_DataEngineering)
 - <img src="/assets/icons/icon-complete-red.svg"> [(04.14~05.15) Generative AI Developer Training & Career Placement Course(164H)](/en/history/2026-04-14-IPA_GenAI)
-- <img src="/assets/icons/icon-complete-red.svg"> (03.10/11/18) SSAFY 14th Cohort Expert Mentoring(14H)
+- <img src="/assets/icons/icon-complete-red.svg"> (03.10~11, 03.18) SSAFY 14th Cohort Expert Mentoring(14H)
 - <img src="/assets/icons/icon-complete-red.svg"> [(01.08) Practical Smart Work with AI Tools (Beginner–Intermediate): Online(4H)](/en/history/2026-01-08-IPA_RISE_AI_Tech_02)
 - <img src="/assets/icons/icon-complete-red.svg"> [(01.06) Practical Course on AI-Powered Research Proposals, Planning, and Report Writing (Intermediate): Online(4H)](/en/history/2026-01-06-IPA_RISE_AI_Tech_01)
 </div>
