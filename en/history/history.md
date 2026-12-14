@@ -1,8 +1,13 @@
 ---
 layout: page
-title: Teaching and Mentoring Experience
+lang: en
+title: Lecture & Mentoring History
 permalink: /en/history/
-hide_description: true
+description: Records of corporate training, workshops, and technical mentoring
+hide_description: false
+categories:
+tags:
+recommended_posts:
 qna: false
 ---
 * toc

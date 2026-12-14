@@ -1,6 +1,6 @@
 ---
 layout: page
-title: Curriculum
+title: 커리큘럼
 permalink: /kr/curriculum/
 hide_description: true
 qna: false

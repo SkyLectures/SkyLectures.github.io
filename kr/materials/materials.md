@@ -1,6 +1,6 @@
 ---
 layout: page
-title: 학습 자료 모음
+title: 강의 자료
 permalink: /kr/materials/
 description: "각 주제 별로 학습자료가 분류되어 있습니다. 필요한 항목을 직접 찾아서 사용하시기 바랍니다."
 categories:

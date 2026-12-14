@@ -1,0 +1,22 @@
+repo: "SkyLectures/SkyLectures.github.io"
+repo_id: "R_kgDON3j6Wg"
+category: "Q&A"
+category_id: "DIC_kwDON3j6Ws4DCm_-"
+mapping: "pathname"
+strict: "0"
+reactions_enabled: "1"
+emit_metadata: "0"
+input_position: "top"
+theme: "preferred_color_scheme"
+loading: "lazy"
+
+locales:
+  kr:
+    title: "💬 Q&A 및 의견 나누기"
+    lang: "ko"
+  en:
+    title: "💬 Q&A & Discussion"
+    lang: "en"
+  jp:
+    title: "💬 質問・コメント"
+    lang: "ja"

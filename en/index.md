@@ -29,16 +29,16 @@ qna: false
 
 <span style="color: #555; font-size: 13px;">You can view various learning materials used in lectures by category.</span>
 
-<span class="str-btn str-btn--coral">AI & LLM</span>&nbsp;
-<span class="str-btn str-btn--coral">AI Work Automation</span>&nbsp;
-<span class="str-btn str-btn--coral">Data & Analytics</span>&nbsp;
-<span class="str-btn str-btn--amber">Python</span>&nbsp;
-<span class="str-btn str-btn--amber">Web Dev</span>&nbsp;
-<span class="str-btn str-btn--amber">Dev Tools</span>&nbsp;
-<span class="str-btn str-btn--blue">Cloud & Infra</span>&nbsp;
-<span class="str-btn str-btn--blue">Linux</span>&nbsp;
-<span class="str-btn str-btn--mint">SBC & IoT</span>&nbsp;
-<span class="str-btn str-btn--mint">Smart Factory</span><br><br>
+<a href="/en/materials/a01-ai"><span class="str-btn str-btn--coral">AI & LLM</span></a>&nbsp;
+<a href="/en/materials/a02-ai-work-automation"><span class="str-btn str-btn--coral">AI Work Automation</span></a>&nbsp;
+<a href="/en/materials/a03-data-analytics"><span class="str-btn str-btn--coral">Data & Analytics</span></a>&nbsp;
+<a href="/en/materials/d01-python"><span class="str-btn str-btn--amber">Python</span></a>&nbsp;
+<a href="/en/materials/d02-web-dev"><span class="str-btn str-btn--amber">Web Dev</span></a>&nbsp;
+<a href="/en/materials/d03-dev-tools"><span class="str-btn str-btn--amber">Dev Tools</span></a>&nbsp;
+<a href="/en/materials/f01-cloud-system"><span class="str-btn str-btn--blue">Cloud & Infra</span></a>&nbsp;
+<a href="/en/materials/f02-linux"><span class="str-btn str-btn--blue">Linux</span></a>&nbsp;
+<a href="/en/materials/s01-sbc-iot"><span class="str-btn str-btn--mint">SBC & IoT</span></a>&nbsp;
+<a href="/en/materials/s02-smart-factory"><span class="str-btn str-btn--mint">Smart Factory</span></a><br><br>
 
 
 ## 👩🏻‍🏫 Lecture Schedule

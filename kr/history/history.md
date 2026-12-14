@@ -1,13 +1,13 @@
 ---
 layout: page
+lang: kr
 permalink: /kr/history/
 title: 강의 및 멘토링 이력
-subtitle:
-description:
+description: 기업·기관 출강 및 기술 멘토링 기록
 hide_description: false
 categories:
 tags:
-related_posts:
+recommended_posts:
 qna: false
 ---
 * toc

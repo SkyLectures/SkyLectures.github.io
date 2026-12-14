@@ -13,6 +13,9 @@ recommended_posts:
     - /kr/materials/S03-06-02-01_01-GenAiPrinciple
 qna: false
 ---
+* toc
+{:toc}
+
 
 > 📢 <span style="color: #C33;">**Notice:**</span> Link 수정 작업 진행 중 (2026.12.10~)
 {: .gray-quote}
@@ -28,15 +31,15 @@ qna: false
 <span style="color: #555; font-size: 13px;">강의에 사용되는 다양한 학습자료들을 카테고리별로 볼 수 있습니다.</span>
 
 <a href="/kr/materials/a01-ai"><span class="str-btn str-btn--coral">AI & LLM</span></a>&nbsp;
-<span class="str-btn str-btn--coral">AI Work Automation</span>&nbsp;
-<span class="str-btn str-btn--coral">Data & Analytics</span>&nbsp;
-<span class="str-btn str-btn--amber">Python</span>&nbsp;
-<span class="str-btn str-btn--amber">Web Dev</span>&nbsp;
-<span class="str-btn str-btn--amber">Dev Tools</span>&nbsp;
-<span class="str-btn str-btn--blue">Cloud & Infra</span>&nbsp;
-<span class="str-btn str-btn--blue">Linux</span>&nbsp;
-<span class="str-btn str-btn--mint">SBC & IoT</span>&nbsp;
-<span class="str-btn str-btn--mint">Smart Factory</span><br><br>
+<a href="/kr/materials/a02-ai-work-automation"><span class="str-btn str-btn--coral">AI Work Automation</span></a>&nbsp;
+<a href="/kr/materials/a03-data-analytics"><span class="str-btn str-btn--coral">Data & Analytics</span></a>&nbsp;
+<a href="/kr/materials/d01-python"><span class="str-btn str-btn--amber">Python</span></a>&nbsp;
+<a href="/kr/materials/d02-web-dev"><span class="str-btn str-btn--amber">Web Dev</span></a>&nbsp;
+<a href="/kr/materials/d03-dev-tools"><span class="str-btn str-btn--amber">Dev Tools</span></a>&nbsp;
+<a href="/kr/materials/f01-cloud-system"><span class="str-btn str-btn--blue">Cloud & Infra</span></a>&nbsp;
+<a href="/kr/materials/f02-linux"><span class="str-btn str-btn--blue">Linux</span></a>&nbsp;
+<a href="/kr/materials/s01-sbc-iot"><span class="str-btn str-btn--mint">SBC & IoT</span></a>&nbsp;
+<a href="/kr/materials/s02-smart-factory"><span class="str-btn str-btn--mint">Smart Factory</span></a><br><br>
 
 
 ## 👩🏻‍🏫 강의일정

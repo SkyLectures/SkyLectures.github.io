@@ -1,8 +1,13 @@
 ---
 layout: page
+lang: jp
 title: 講義・メンタリング実績
 permalink: /jp/history/
-hide_description: true
+description: 企業・機関向け講義および技術メンタリングの実績
+hide_description: false
+categories:
+tags:
+recommended_posts:
 qna: false
 ---
 * toc

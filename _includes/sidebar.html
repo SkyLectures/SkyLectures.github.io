@@ -3,55 +3,60 @@
 {% assign p4 = url | slice: 0, 4 %}
 
 {% assign current_lang = "kr" %}
-{% if p4 == "/jp/" %}{% assign current_lang = "jp" %}
-{% elsif p4 == "/en/" %}{% assign current_lang = "en" %}
+{% if p4 == "/jp/" %}
+    {% assign current_lang = "jp" %}
+{% elsif p4 == "/en/" %}
+    {% assign current_lang = "en" %}
 {% endif %}
 
 {% assign target_subpath = "/" %}
 {% if p4 == "/kr/" or p4 == "/jp/" or p4 == "/en/" %}
     {% assign rest = url | slice: 3, 9999 %}
-    {% if rest != "" %}{% assign target_subpath = rest %}{% endif %}
-{% endif %}
-
-{% if target_subpath == "/" and p4 != "/kr/" and p4 != "/jp/" and p4 != "/en/" %}
-  {% assign kr_href = home_path %}
-  {% assign jp_href = "/jp/" %}
-  {% assign en_href = "/en/" %}
-{% else %}
-  {% assign kr_href = "/kr" | append: target_subpath %}
-  {% assign jp_href = "/jp" | append: target_subpath %}
-  {% assign en_href = "/en" | append: target_subpath %}
+    {% if rest != "" %}
+        {% assign target_subpath = rest %}
+    {% endif %}
 {% endif %}
 
 <nav class="lang-switcher" aria-label="Language switcher">
-  <a href="/kr{{ target_subpath }}" class="lang-btn {% if current_lang == 'kr' %}is-active{% endif %}"
-     {% if current_lang == 'kr' %}aria-current="true"{% endif %}>한국어</a>
-  <a href="/jp{{ target_subpath }}" class="lang-btn {% if current_lang == 'jp' %}is-active{% endif %}"
-     {% if current_lang == 'jp' %}aria-current="true"{% endif %}>日本語</a>
-  <a href="/en{{ target_subpath }}" class="lang-btn {% if current_lang == 'en' %}is-active{% endif %}"
-     {% if current_lang == 'en' %}aria-current="true"{% endif %}>English</a>
+    {% assign langs = "kr:한국어,jp:日本語,en:English" | split: "," %}
+    {% for pair in langs %}
+        {% assign parts = pair | split: ":" %}
+        {% assign code = parts[0] %}
+        {% assign label = parts[1] %}
+        {% assign is_active = false %}
+        {% if current_lang == code %}{% assign is_active = true %}{% endif %}
+        <a href="/{{ code }}{{ target_subpath }}"
+            class="lang-btn{% if is_active %} is-active{% endif %}"
+            {% if is_active %}aria-current="true"{% endif %}>{{ label }}</a>
+    {% endfor %}
 </nav>
 
 <div>
-    <div class="sidebar-about"> 
-        <a class="no-hover" href="/{{ current_lang }}/" tabindex="-1"><img src="/assets/images/sites/skylectures_logo3.png" class="avatar" alt="Sky Lectures" loading="lazy"></a><br>
-        <!--<a class="sidebar-title" href="/"><h2>Sky Lectures</h2></a>-->
+    <div class="sidebar-about">
+        <a class="no-hover" href="/{{ current_lang }}/" tabindex="-1">
+            <img src="/assets/images/sites/skylectures_logo3.png" class="avatar" alt="Sky Lectures" loading="lazy">
+        </a>
     </div>
-    <nav> 
-        <ul>
-            <li><a href="/{{ current_lang }}/about/" class="sidebar-nav-item" style="margin-bottom: 2.5rem;">Instructor Profile</a></li>
-        </ul>
-    </nav>
-    <nav> 
-        <ul>
-            <li><a href="/{{ current_lang }}/history/" class="sidebar-nav-item">Lecture History</a></li>
-            <li><a href="/{{ current_lang }}/curriculum/" class="sidebar-nav-item">Curriculum</a></li>
-            <li><a href="/{{ current_lang }}/materials/" class="sidebar-nav-item" style="margin-bottom: 2.5rem;">Learning Materials</a></li>
-        </ul>
-    </nav>
-    <nav> 
-        <ul>
-            <li><a href="https://aidalab.tistory.com" class="sidebar-nav-item" target="_blank"> AiDALab Blog </a></li>
-        </ul>
-    </nav>
+
+    {% assign nav_items = site.data.navigation[current_lang] | default: site.data.navigation.kr %}
+    {% for grp in (1..3) %}
+        {% assign group_items = nav_items | where: "group", grp %}
+        {% if group_items.size > 0 %}
+            <nav>
+                <ul>
+                {% for item in group_items %}
+                    <li>
+                        {% assign href_val = item.url %}
+                        {% unless item.external %}
+                            {% assign href_val = item.url | relative_url %}
+                        {% endunless %}
+                        <a href="{{ href_val }}" class="sidebar-nav-item"
+                            {% if item.spacer %}style="margin-bottom: 2.5rem;"{% endif %}
+                            {% if item.external %}target="_blank" rel="noopener noreferrer"{% endif %}>{{ item.title }}</a>
+                    </li>
+                {% endfor %}
+                </ul>
+            </nav>
+        {% endif %}
+    {% endfor %}
 </div>

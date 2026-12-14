@@ -1,0 +1,59 @@
+kr:
+  - title: "강사 소개"
+    url: "/kr/about/"
+    group: 1
+    spacer: true
+  - title: "강의 이력"
+    url: "/kr/history/"
+    group: 2
+  - title: "커리큘럼"
+    url: "/kr/curriculum/"
+    group: 2
+  - title: "강의 자료"
+    url: "/kr/materials/"
+    group: 2
+    spacer: true
+  - title: "AiDALab 블로그"
+    url: "https://aidalab.tistory.com"
+    group: 3
+    external: true
+
+en:
+  - title: "Instructor Profile"
+    url: "/en/about/"
+    group: 1
+    spacer: true
+  - title: "Lecture History"
+    url: "/en/history/"
+    group: 2
+  - title: "Curriculum"
+    url: "/en/curriculum/"
+    group: 2
+  - title: "Learning Materials"
+    url: "/en/materials/"
+    group: 2
+    spacer: true
+  - title: "AiDALab Blog"
+    url: "https://aidalab.tistory.com"
+    group: 3
+    external: true
+
+jp:
+  - title: "講師プロフィール"
+    url: "/jp/about/"
+    group: 1
+    spacer: true
+  - title: "講義実績"
+    url: "/jp/history/"
+    group: 2
+  - title: "カリキュラム"
+    url: "/jp/curriculum/"
+    group: 2
+  - title: "講義資料"
+    url: "/jp/materials/"
+    group: 2
+    spacer: true
+  - title: "AiDALab ブログ"
+    url: "https://aidalab.tistory.com"
+    group: 3
+    external: true
