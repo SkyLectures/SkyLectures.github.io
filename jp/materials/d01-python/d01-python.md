@@ -2,12 +2,13 @@
 layout: page
 lang: jp
 permalink: /jp/materials/d01-python
-title: Python
-description: 
+title: "Python"
+description: >-
+    変数・データ型・制御構文・関数やクラスなどの基本文法から、仮想環境・パッケージ管理、ファイル・データ処理、自動化スクリプトまで、開発やデータ・AI活用の土台となるPythonプログラミングを学びます。
 hide_description: false
 categories: [materials, python]
-tags:
-recommended_posts:
+tags: []
+recommended_posts: []
 qna: false
 ---
 * toc

@@ -2,12 +2,13 @@
 layout: page
 lang: en
 permalink: /en/materials/f01-cloud-system
-title: Cloud & Infrastructure
-description: 
+title: "Cloud & Infrastructure"
+description: >-
+    Learn cloud and infrastructure technologies—from virtualization, containers, and orchestration to cloud architecture, networking, storage, IaC, CI/CD, monitoring, and security—for running reliable, scalable systems.
 hide_description: false
 categories: [materials, cloud-system]
-tags:
-recommended_posts:
+tags: []
+recommended_posts: []
 qna: false
 ---
 * toc

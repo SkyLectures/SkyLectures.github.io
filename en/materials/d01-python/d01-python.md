@@ -2,12 +2,13 @@
 layout: page
 lang: en
 permalink: /en/materials/d01-python
-title: Python
-description: 
+title: "Python"
+description: >-
+    Learn Python programming—from core syntax like variables, data types, control flow, functions, and classes to virtual environments, package management, file/data handling, and automation scripting—building a solid foundation for software development, data, and AI.
 hide_description: false
 categories: [materials, python]
-tags:
-recommended_posts:
+tags: []
+recommended_posts: []
 qna: false
 ---
 * toc

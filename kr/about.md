@@ -1,10 +1,19 @@
 ---
 layout: page
-title: Instructor Profile
+lang: kr
 permalink: /kr/about/
-hide_description: true
+title: "강사 소개"
+description: >-
+    AiDALab 대표이자 Sky Lectures 운영자인 AI·SW 개발 및 기술 교육 전문가 양석환의 프로필입니다. 1994년부터 한국과 일본에서 축적한 엔터프라이즈 시스템·스마트팩토리·AI 연구개발 경험과 강의·멘토링 분야를 소개합니다.
+hide_description: false
+categories: []
+tags: []
+recommended_posts: []
 qna: false
 ---
+* toc
+{:toc}
+
 
 > 양석환
 {: .about-quote}

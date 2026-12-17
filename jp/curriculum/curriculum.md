@@ -1,12 +1,19 @@
 ---
 layout: page
-title: Curriculum
+lang: jp
 permalink: /jp/curriculum/
-hide_description: true
+title: "カリキュラム"
+description: >-
+  AI・データサイエンス・ソフトウェア開発など多様な講義資料を、目的や学習の流れに合わせて体系的にまとめたカリキュラム案内です。
+hide_description: false
+categories: [curriculum]
+tags: []
+recommended_posts: []
 qna: false
 ---
-- toc
+* toc
 {:toc}
+
 
 ## 1. スマートファクトリー＆製造AX
 

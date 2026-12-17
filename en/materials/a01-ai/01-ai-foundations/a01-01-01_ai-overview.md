@@ -1,12 +1,15 @@
 ---
 layout: page
-title:  "AI Overview"
+lang: en
 permalink: /en/materials/a01-01-01_ai-overview
-description: "Learn the basic concepts of AI, starting with what AI is."
-categories:
-    - materials
-tags:
-    - AI
+title:  "AI Overview"
+description: >-
+    Learn the basic concepts of AI, starting with what AI is.
+hide_description: false
+categories: [materials, ai]
+tags: [ai, llm]
+recommended_posts: []
+qna: false
 ---
 * toc
 {:toc}
@@ -24,7 +27,7 @@ tags:
 ### 1.1 AI Overview
 
 <div class="insert-image" style="text-align: center;">
-    <img style="width: 700px;" src="/assets/images/contents/a01/en/a01-01-01_ai-overview-01.jpg">
+    <img style="width: 700px;" src="/assets/images/contents/a01/{{page.lang}}/a01-01-01_ai-overview-01.jpg">
     <span style="width: 760px;" class="caption">(Source: Sky Lectures / AiDALab, Redrawing with AI)</span><br>
 </div>
 
@@ -52,7 +55,7 @@ tags:
     - Imitates biological or physical/mechanical functions of an individual (a human).
 
     <div class="insert-image" style="text-align: center;">
-        <img style="width: 900px;" src="/assets/images/contents/a01/en/a01-01-01_ai-overview-02.jpg">
+        <img style="width: 900px;" src="/assets/images/contents/a01/{{page.lang}}/a01-01-01_ai-overview-02.jpg">
         <span style="width: 840px;" class="caption">(Source: Sky Lectures / AiDALab, Redrawing with AI)</span><br>
     </div>
 
@@ -89,7 +92,7 @@ tags:
     - <span style="color: #C33;">**Once computers and AI could work with language (Natural Language), systems that used to just crunch numbers, run industry tasks, or make predictions started reflecting human civilization and culture.**</span>
 
     <div class="insert-image" style="text-align: center;">
-        <img style="width: 900px;" src="/assets/images/contents/a01/en/a01-01-01_ai-overview-03.jpg">
+        <img style="width: 900px;" src="/assets/images/contents/a01/{{page.lang}}/a01-01-01_ai-overview-03.jpg">
         <span style="width: 840px;" class="caption">(Source: Sky Lectures / AiDALab, Redrawing with AI)</span><br>
     </div>
 

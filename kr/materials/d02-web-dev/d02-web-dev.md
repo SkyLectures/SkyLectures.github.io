@@ -2,12 +2,13 @@
 layout: page
 lang: kr
 permalink: /kr/materials/d02-web-dev
-title: 웹 개발
-description: 
+title: "웹 개발"
+description: >-
+    HTML·CSS·JavaScript의 기초와 반응형 UI 구성부터 프론트엔드 프레임워크, 백엔드 API 및 데이터베이스 연동, 웹 서비스 배포와 보안까지, 현대적인 웹 애플리케이션을 설계하고 구현하는 웹 개발 기술을 학습합니다.
 hide_description: false
 categories: [materials, web-dev]
-tags:
-recommended_posts:
+tags: []
+recommended_posts: []
 qna: false
 ---
 * toc

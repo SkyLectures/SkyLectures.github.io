@@ -2,12 +2,13 @@
 layout: page
 lang: kr
 permalink: /kr/materials/d01-python
-title: Python
-description: 
+title: "Python"
+description: >-
+    변수와 자료형, 제어문, 함수·클래스 같은 기초 문법부터 가상환경·패키지 관리, 파일·데이터 처리 및 자동화 스크립팅까지, 실무 개발과 AI·데이터 분석의 기반이 되는 Python 프로그래밍을 학습합니다.
 hide_description: false
 categories: [materials, python]
-tags:
-recommended_posts:
+tags: []
+recommended_posts: []
 qna: false
 ---
 * toc

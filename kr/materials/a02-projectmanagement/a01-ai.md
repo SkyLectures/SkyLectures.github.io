@@ -1,7 +1,7 @@
 ---
 layout: page
 lang: kr
-permalink: /kr/materials/a01-ai
+permalink: 
 title: AI/LLM
 description: AI(인공지능)란 무엇인가부터 시작하여 AI의 전반적인 개념과 기술을 학습합니다.
 hide_description: false

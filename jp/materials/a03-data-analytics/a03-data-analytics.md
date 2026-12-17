@@ -2,12 +2,13 @@
 layout: page
 lang: jp
 permalink: /jp/materials/a03-data-analytics
-title: データ分析
-description: 
+title: "データ分析"
+description: >-
+    データの収集・クレンジング、探索的データ分析（EDA）、可視化からSQL・BIダッシュボードやエンタープライズデータパイプラインの構築まで、データからインサイトを導き意思決定を支えるデータ分析・エンジニアリング技術を学びます。
 hide_description: false
 categories: [materials, data-analytics]
-tags:
-recommended_posts:
+tags: []
+recommended_posts: []
 qna: false
 ---
 * toc

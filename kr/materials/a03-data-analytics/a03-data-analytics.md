@@ -2,12 +2,13 @@
 layout: page
 lang: kr
 permalink: /kr/materials/a03-data-analytics
-title: 데이터 분석
-description: 
+title: "데이터 분석"
+description: >-
+    데이터 수집과 정제, 탐색적 데이터 분석(EDA) 및 시각화부터 SQL·BI 대시보드와 엔터프라이즈 데이터 파이프라인까지, 데이터를 기반으로 인사이트를 도출하고 의사결정을 지원하는 데이터 분석·엔지니어링 기술을 학습합니다.
 hide_description: false
 categories: [materials, data-analytics]
-tags:
-recommended_posts:
+tags: []
+recommended_posts: []
 qna: false
 ---
 * toc

@@ -2,12 +2,13 @@
 layout: page
 lang: jp
 permalink: /jp/materials/a02-ai-work-automation
-title: AI業務自動化
-description: 
+title: "AI業務自動化"
+description: >-
+    プロンプトエンジニアリングやノーコード・ローコード自動化ツールからAIエージェントワークフローの構築まで、定型業務を効率化し実務の生産性を最大化するAI業務自動化の技術を学びます。
 hide_description: false
 categories: [materials, ai-work-automation]
-tags:
-recommended_posts:
+tags: []
+recommended_posts: []
 qna: false
 ---
 * toc

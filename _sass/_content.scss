@@ -486,7 +486,6 @@ blockquote {
         margin: 0 auto;
     }
 }
-
 /* ==========================================================================
    문자열 버튼(.str-btn) 공통 및 변형 스타일
    ========================================================================== */
@@ -498,7 +497,7 @@ blockquote {
     --btn-color: #4d59c2;
     --btn-hover-bg: #1d4ed8;
     --btn-hover-border: #1d4ed8;
-    --btn-hover-color: var(--btn-color);
+    --btn-hover-color: #ffffff;
     --btn-active-bg: #1e40af;
     --btn-focus-ring: #93c5fd;
 
@@ -516,6 +515,7 @@ blockquote {
     text-decoration: none; /* <a> 태그 밑줄 제거 */
     cursor: pointer;
     user-select: none; /* 텍스트 드래그 방지 */
+    box-sizing: border-box;
     transition: background-color 0.15s ease, border-color 0.15s ease, color 0.15s ease, transform 0.1s ease, box-shadow 0.15s ease;
 }
 
@@ -536,7 +536,7 @@ blockquote {
 }
 
 /* --------------------------------------------------------------------------
-   형태 변형 (Outline / Disabled)
+   형태 변형 (Outline / Disabled / Status / Link)
    -------------------------------------------------------------------------- */
 
 /* 외곽선 스타일 변형 */
@@ -561,6 +561,59 @@ blockquote {
     opacity: 0.5;
     cursor: not-allowed;
     pointer-events: none;
+}
+
+/* 상태변환버튼 (마우스오버 처리 없음) */
+.str-btn--status {
+    cursor: default;
+    transition: none;
+    padding: 2px 4px;
+    font-size: 9px;
+    border-radius: 4px;
+}
+
+.str-btn--status:hover,
+.str-btn--status:active {
+    color: var(--btn-color);
+    background-color: var(--btn-bg);
+    border-color: var(--btn-border);
+    transform: none;
+}
+
+/* 상태별 색상 매핑 (준비 / 진행 / 완료) */
+.str-btn--ready {
+    --btn-bg: #408d36;
+    --btn-border: #054735;
+    --btn-color: #dffdee;
+}
+
+.str-btn--progress {
+    --btn-bg: #446bbe;
+    --btn-border: #1f2ca0;
+    --btn-color: #dde7fc;
+}
+
+.str-btn--done {
+    --btn-bg: #bb3333;
+    --btn-border: #9f1212;
+    --btn-color: #f7dada;
+}
+
+/* 링크버튼 (서브타이틀 옆 'Link' 용도) */
+.str-btn--link {
+    --btn-bg: #eff6ff;
+    --btn-border: #bfdbfe;
+    --btn-color: #1d4ed8;
+    --btn-hover-bg: #2563eb;
+    --btn-hover-border: #2563eb;
+    --btn-hover-color: #ffffff;
+    --btn-active-bg: #1e40af;
+
+    min-width: 52px;
+    height: 26px;
+    padding: 0 10px;
+    font-size: 12px;
+    letter-spacing: 0.02em;
 }
 
 /* --------------------------------------------------------------------------

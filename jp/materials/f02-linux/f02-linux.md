@@ -2,12 +2,13 @@
 layout: page
 lang: jp
 permalink: /jp/materials/f02-linux
-title: Linux
-description: 
+title: "Linux"
+description: >-
+    ファイルシステムやシェル・コマンド、ユーザー・権限管理からプロセス・サービス制御、ネットワーク設定、シェルスクリプト、システムセキュリティまで、サーバーや開発環境の基盤となるLinuxを学びます。
 hide_description: false
 categories: [materials, linux]
-tags:
-recommended_posts:
+tags: []
+recommended_posts: []
 qna: false
 ---
 * toc

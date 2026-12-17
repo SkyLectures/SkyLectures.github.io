@@ -2,12 +2,13 @@
 layout: page
 lang: jp
 permalink: /jp/materials/f01-cloud-system
-title: クラウド・インフラ
-description: 
+title: "クラウド・インフラ"
+description: >-
+    仮想化やコンテナ・オーケストレーション、クラウドアーキテクチャ、ネットワーキング・ストレージからIaC、CI/CD、モニタリング、セキュリティまで、安定かつ拡張性の高いシステム運用のためのクラウド・インフラ技術を学びます。
 hide_description: false
 categories: [materials, cloud-system]
-tags:
-recommended_posts:
+tags: []
+recommended_posts: []
 qna: false
 ---
 * toc

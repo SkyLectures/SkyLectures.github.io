@@ -1,12 +1,19 @@
 ---
 layout: page
-title: Curriculum
+lang: en
 permalink: /en/curriculum/
-hide_description: true
+title: "Curriculum"
+description: >-
+    Structured learning curricula that organize lecture materials across AI, data science, and software development into clear pathways tailored to your goals.
+hide_description: false
+categories: [curriculum]
+tags: []
+recommended_posts: []
 qna: false
 ---
-- toc
+* toc
 {:toc}
+
 
 ## 1. Smart Factory & Manufacturing AX
 

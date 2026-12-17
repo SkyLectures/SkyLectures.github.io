@@ -2,12 +2,13 @@
 layout: page
 lang: kr
 permalink: /kr/materials/d03-dev-tools
-title: 개발 도구
-description: 
+title: "개발 도구"
+description: >-
+    Git 버전 관리와 코드 에디터·터미널 환경부터 빌드·디버깅 도구, 패키지 매니저, 로컬 개발 환경 구성까지, 개발 속도와 코드 품질을 높이는 개발 도구 활용법을 학습합니다.
 hide_description: false
 categories: [materials, dev-tools]
-tags:
-recommended_posts:
+tags: []
+recommended_posts: []
 qna: false
 ---
 * toc

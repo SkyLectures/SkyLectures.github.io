@@ -2,12 +2,13 @@
 layout: page
 lang: kr
 permalink: /kr/materials/f01-cloud-system
-title: 클라우드 & 인프라
-description: 
+title: "클라우드 & 인프라"
+description: >-
+    가상화와 컨테이너·오케스트레이션, 클라우드 아키텍처와 네트워킹·스토리지부터 IaC와 CI/CD, 모니터링 및 보안까지, 안정적이고 확장 가능한 서비스 운영을 위한 클라우드와 인프라 기술을 학습합니다.
 hide_description: false
 categories: [materials, cloud-system]
-tags:
-recommended_posts:
+tags: []
+recommended_posts: []
 qna: false
 ---
 * toc

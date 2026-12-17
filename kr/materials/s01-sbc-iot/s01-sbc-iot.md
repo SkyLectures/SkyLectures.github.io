@@ -2,12 +2,13 @@
 layout: page
 lang: kr
 permalink: /kr/materials/s01-sbc-iot
-title: SBC & IoT
-description: 
+title: "SBC & IoT"
+description: >-
+    싱글보드컴퓨터(SBC) 환경 구성과 GPIO·센서·액추에이터 제어부터 UART·I2C·SPI 통신, 엣지 추론 및 IoT 데이터 수집·연동까지, 물리 세계와 연결된 임베디드·IoT 시스템을 학습합니다.
 hide_description: false
 categories: [materials, sbc-iot]
 tags: [sbc, iot]
-recommended_posts:
+recommended_posts: []
 qna: false
 ---
 * toc

@@ -1,12 +1,19 @@
 ---
 layout: page
-title: 커리큘럼
+lang: kr
 permalink: /kr/curriculum/
-hide_description: true
+title: "커리큘럼"
+description: >-
+  인공지능, 데이터 과학, 소프트웨어 개발 등 다양한 주제의 강의자료를 목적과 흐름에 맞게 구성한 맞춤형 학습 커리큘럼 안내입니다.
+hide_description: false
+categories: [curriculum]
+tags: []
+recommended_posts: []
 qna: false
 ---
 * toc
 {:toc}
+
 
 ## 1. 스마트팩토리 & 제조 AX
 

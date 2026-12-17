@@ -2,12 +2,13 @@
 layout: page
 lang: jp
 permalink: /jp/materials/d03-dev-tools
-title: 開発ツール
-description: 
+title: "開発ツール"
+description: >-
+    Gitによるバージョン管理やコードエディタ・ターミナル環境から、ビルド・デバッグツール、パッケージマネージャ、ローカル開発環境の構築まで、開発効率とコード品質を高める開発ツールの活用法を学びます。
 hide_description: false
 categories: [materials, dev-tools]
-tags:
-recommended_posts:
+tags: []
+recommended_posts: []
 qna: false
 ---
 * toc

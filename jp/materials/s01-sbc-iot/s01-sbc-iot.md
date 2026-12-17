@@ -2,12 +2,13 @@
 layout: page
 lang: jp
 permalink: /jp/materials/s01-sbc-iot
-title: SBC・IoT
-description: 
+title: "SBC・IoT"
+description: >-
+    シングルボードコンピュータ（SBC）の環境構築やGPIO・センサー・アクチュエータ制御から、UART・I2C・SPI通信、エッジ推論、IoTデータ収集・連携まで、物理世界とつながる組込み・IoTシステムを学びます。
 hide_description: false
 categories: [materials, sbc-iot]
 tags: [sbc, iot]
-recommended_posts:
+recommended_posts: []
 qna: false
 ---
 * toc

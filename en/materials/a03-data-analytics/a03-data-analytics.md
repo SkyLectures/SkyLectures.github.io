@@ -2,12 +2,13 @@
 layout: page
 lang: en
 permalink: /en/materials/a03-data-analytics
-title: Data & Analytics
-description:
+title: "Data & Analytics"
+description: >-
+    Learn data analytics and engineering—from data collection, cleaning, exploratory data analysis (EDA), and visualization to SQL, BI dashboards, and enterprise data pipelines—to uncover insights and drive data-informed decisions.
 hide_description: false
 categories: [materials, data-analytics]
-tags:
-recommended_posts:
+tags: []
+recommended_posts: []
 qna: false
 ---
 * toc

@@ -1,12 +1,15 @@
 ---
 layout: page
-title:  "AI 概要"
+lang: jp
 permalink: /jp/materials/a01-01-01_ai-overview
-description: "「AIとは何か」から始めて、AIの基本的な考え方を学びます。"
-categories:
-    - materials
-tags:
-    - AI
+title: "AI 概要"
+description: >-
+    「AIとは何か」から始めて、AIの基本的な考え方を学びます。
+hide_description: false
+categories: [materials]
+tags: [ai]
+recommended_posts: []
+qna: false
 ---
 * toc
 {:toc}
@@ -24,7 +27,7 @@ tags:
 ### 1.1 AI 概要
 
 <div class="insert-image" style="text-align: center;">
-    <img style="width: 700px;" src="/assets/images/contents/a01/jp/a01-01-01_ai-overview-01.jpg">
+    <img style="width: 700px;" src="/assets/images/contents/a01/{{page.lang}}/a01-01-01_ai-overview-01.jpg">
     <span style="width: 760px;" class="caption">(Source: Sky Lectures / AiDALab, Redrawing with AI)</span><br>
 </div>
 
@@ -52,7 +55,7 @@ tags:
     - ひとりの人間が持つ生得的・機械的な働きをまねたものです。
 
     <div class="insert-image" style="text-align: center;">
-        <img style="width: 900px;" src="/assets/images/contents/a01/jp/a01-01-01_ai-overview-02.jpg">
+        <img style="width: 900px;" src="/assets/images/contents/a01/{{page.lang}}/a01-01-01_ai-overview-02.jpg">
         <span style="width: 840px;" class="caption">(Source: Sky Lectures / AiDALab, Redrawing with AI)</span><br>
     </div>
 
@@ -89,7 +92,7 @@ tags:
     - <span style="color: #C33;">**言葉（Natural Language）をコンピューターやAIが扱えるようになったことで、これまで計算や作業、予測が中心だった仕組みに、人が積み上げてきた文明や文化が反映され始めました。**</span>
 
     <div class="insert-image" style="text-align: center;">
-        <img style="width: 900px;" src="/assets/images/contents/a01/jp/a01-01-01_ai-overview-03.jpg">
+        <img style="width: 900px;" src="/assets/images/contents/a01/{{page.lang}}/a01-01-01_ai-overview-03.jpg">
         <span style="width: 840px;" class="caption">(Source: Sky Lectures / AiDALab, Redrawing with AI)</span><br>
     </div>
 

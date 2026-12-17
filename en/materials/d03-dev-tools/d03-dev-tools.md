@@ -2,12 +2,13 @@
 layout: page
 lang: en
 permalink: /en/materials/d03-dev-tools
-title: Developer Tools
-description: 
+title: "Developer Tools"
+description: >-
+    Learn developer tools—from Git version control, code editors, and terminal workflows to build and debugging tools, package managers, and local development setups—to boost coding speed and code quality.
 hide_description: false
 categories: [materials, dev-tools]
-tags:
-recommended_posts:
+tags: []
+recommended_posts: []
 qna: false
 ---
 * toc

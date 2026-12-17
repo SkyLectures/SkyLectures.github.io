@@ -2,12 +2,13 @@
 layout: page
 lang: en
 permalink: /en/materials/d02-web-dev
-title: Web Development
-description: 
+title: "Web Development"
+description: >-
+    Learn web development—from HTML, CSS, JavaScript fundamentals, and responsive UI design to frontend frameworks, backend APIs, database integration, deployment, and web security—to build modern web applications.
 hide_description: false
 categories: [materials, web-dev]
-tags:
-recommended_posts:
+tags: []
+recommended_posts: []
 qna: false
 ---
 * toc

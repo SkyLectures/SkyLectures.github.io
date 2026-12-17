@@ -2,12 +2,13 @@
 layout: page
 lang: kr
 permalink: /kr/materials/a02-ai-work-automation
-title: AI 업무 자동화
-description: 
+title: "AI 업무 자동화"
+description: >-
+    프롬프트 엔지니어링과 노코드·로우코드 자동화 도구부터 AI 에이전트 워크플로우 구축까지, 반복 업무를 효율화하고 실무 생산성을 극대화하는 AI 업무 자동화 기술을 학습합니다.
 hide_description: false
 categories: [materials, ai-work-automation]
-tags:
-recommended_posts:
+tags: []
+recommended_posts: []
 qna: false
 ---
 * toc
@@ -17,10 +18,10 @@ qna: false
 <div class="split-content">
 <div class="split-content-element" markdown="1">
 <span class="split-content-title-green">AI 기초·개요</span>
-- [AI 개요 및 기술 지형](/kr/materials/a01-01-01_ai-overview)
+- [AI 개요 및 기술 지형](/{{page.lang}}/materials/a01-01-01_ai-overview)
 - AI 작동 원리와 학습 패러다임 <img src="/assets/icons/icon-progressing-blue-kr.svg" style="height: 16px; vertical-align: middle;">
 - AI 데이터와 성능 평가의 기초 <img src="/assets/icons/icon-ready-green-kr.svg" style="height: 16px; vertical-align: middle;">
-- [AI 시스템의 End-to-End 개발 공정](/kr/materials/a01-01-04_ai-development-process)
+- [AI 시스템의 End-to-End 개발 공정](/{{page.lang}}/materials/a01-01-04_ai-development-process)
 </div>
 <div class="split-content-element" markdown="1">
 <span class="split-content-title-green">머신러닝·영상처리</span>

@@ -2,12 +2,13 @@
 layout: page
 lang: kr
 permalink: /kr/materials/f02-linux
-title: Linux
-description:
+title: "Linux"
+description: >-
+    파일 시스템과 셸·명령어, 사용자·권한 관리부터 프로세스·서비스 제어, 네트워크 설정, 셸 스크립팅 및 시스템 보안까지, 서버와 개발 환경의 핵심이 되는 Linux 운영체제를 학습합니다.
 hide_description: false
 categories: [materials, linux]
-tags:
-recommended_posts:
+tags: []
+recommended_posts: []
 qna: false
 ---
 * toc

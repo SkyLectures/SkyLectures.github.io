@@ -2,12 +2,13 @@
 layout: page
 lang: jp
 permalink: /jp/materials/d02-web-dev
-title: Web開発
-description: 
+title: "Web開発"
+description: >-
+    HTML・CSS・JavaScriptの基礎やレスポンシブUI設計から、フロントエンドフレームワーク、バックエンドAPI・データベース連携、デプロイ、Webセキュリティまで、モダンなWebアプリケーションを構築するWeb開発技術を学びます。
 hide_description: false
 categories: [materials, web-dev]
-tags:
-recommended_posts:
+tags: []
+recommended_posts: []
 qna: false
 ---
 * toc

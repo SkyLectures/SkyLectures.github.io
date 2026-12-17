@@ -2,12 +2,13 @@
 layout: page
 lang: en
 permalink: /en/materials/s01-sbc-iot
-title: SBC & IoT
-description: 
+title: "SBC & IoT"
+description: >-
+    Learn embedded and IoT systems connected to the physical world—from setting up Single-Board Computers (SBCs) and controlling GPIO, sensors, and actuators to UART, I2C, and SPI communication, edge inference, and IoT data collection and integration.
 hide_description: false
 categories: [materials, sbc-iot]
 tags: [sbc, iot]
-recommended_posts:
+recommended_posts: []
 qna: false
 ---
 * toc

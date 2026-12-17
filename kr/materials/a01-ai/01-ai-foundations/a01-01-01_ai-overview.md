@@ -1,12 +1,15 @@
 ---
 layout: page
-title:  "AI 개요"
+lang: kr
 permalink: /kr/materials/a01-01-01_ai-overview
-description: "AI(인공지능)란 무엇인가?부터 시작하여 AI의 기본적인 개념을 학습합니다."
-categories:
-    - materials
-tags:
-    - AI
+title:  "AI 개요"
+description: >-
+    AI(인공지능)란 무엇인가?부터 시작하여 AI의 기본적인 개념을 학습합니다.
+hide_description: false
+categories: [materials, ai]
+tags: [ai, llm]
+recommended_posts: []
+qna: false
 ---
 * toc
 {:toc}
@@ -24,7 +27,7 @@ tags:
 ### 1.1 AI 개요
 
 <div class="insert-image" style="text-align: center;">
-    <img style="width: 700px;" src="/assets/images/contents/a01/kr/a01-01-01_ai-overview-01.jpg">
+    <img style="width: 700px;" src="/assets/images/contents/a01/{{page.lang}}/a01-01-01_ai-overview-01.jpg">
     <span style="width: 760px;" class="caption">(Source: Sky Lectures / AiDALab, Redrawing with AI)</span><br>
 </div>
 
@@ -52,7 +55,7 @@ tags:
     - 하나의 개체(인간)가 가지는 생물학적/기계적인 기능을 흉내 낸 것
 
     <div class="insert-image" style="text-align: center;">
-        <img style="width: 900px;" src="/assets/images/contents/a01/kr/a01-01-01_ai-overview-02.jpg">
+        <img style="width: 900px;" src="/assets/images/contents/a01/{{page.lang}}/a01-01-01_ai-overview-02.jpg">
         <span style="width: 840px;" class="caption">(Source: Sky Lectures / AiDALab, Redrawing with AI)</span><br>
     </div>
 
@@ -89,7 +92,7 @@ tags:
     - <span style="color: #C33;">**언어(자연어)를 컴퓨터/AI가 처리할 수 있게 되면서 ➜ 단순한 산업, 계산, 예측을 위한 시스템에 인간이 쌓아 올린 문명과 문화가 반영되기 시작**</span>
 
     <div class="insert-image" style="text-align: center;">
-        <img style="width: 900px;" src="/assets/images/contents/a01/kr/a01-01-01_ai-overview-03.jpg">
+        <img style="width: 900px;" src="/assets/images/contents/a01/{{page.lang}}/a01-01-01_ai-overview-03.jpg">
         <span style="width: 840px;" class="caption">(Source: Sky Lectures / AiDALab, Redrawing with AI)</span><br>
     </div>
 

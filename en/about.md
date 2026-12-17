@@ -1,10 +1,19 @@
 ---
 layout: page
-title: Instructor Profile
+lang: en
 permalink: /en/about/
-hide_description: true
+title: "Instructor Profile"
+description: >-
+    Profile of Seokhwan Yang, founder of AiDALab and creator of Sky Lectures. An AI/SW developer and technical educator with a Ph.D. in Computer Engineering and over 30 years of R&D experience across Korea and Japan in enterprise systems, smart manufacturing, and AI.
+hide_description: false
+categories: []
+tags: []
+recommended_posts: []
 qna: false
 ---
+* toc
+{:toc}
+
 
 > Seokhwan Yang
 {: .about-quote}
@@ -32,4 +41,4 @@ qna: false
 ### Teaching & Training Experience
 
 - Serving concurrently as a specialist AI/IT technical instructor since 2020 (3,541 instructional hours as of July 2026)
-- [View Lecture History](/en/lectlog/)
+- [View Lecture History](/{{page.lang}}/lectlog/)

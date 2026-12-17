@@ -1,12 +1,21 @@
 ---
 layout: page
-title: Instructor Profile
+lang: jp
 permalink: /jp/about/
-hide_description: true
+title: "講師プロフィール"
+description: >-
+    AiDALab代表・Sky Lectures運営者であるAI・ソフトウェア開発および技術教育の専門家、梁碩桓（ヤン・ソクファン）のプロフィールです。1994年より韓国と日本で培ったエンタープライズシステム・スマートファクトリー・AI研究開発の実績と講義分野をご紹介します。
+hide_description: false
+categories: []
+tags: []
+recommended_posts: []
 qna: false
 ---
+* toc
+{:toc}
 
-> 梁 碩桓 (Seokhwan Yang)
+
+> 梁 碩桓（ヤン・ソクファン）
 {: .about-quote}
 
 ### 所属：AiDALab 代表（2020年〜現在）
@@ -32,4 +41,4 @@ qna: false
 ### 講義経歴
 
 - 2020年よりAI／IT技術専門講師を兼務（2026年7月時点の講義時間：3,541時間）
-- [講義履歴を見る](/jp/lectlog/)
+- [講義履歴を見る](/{{page.lang}}/lectlog/)

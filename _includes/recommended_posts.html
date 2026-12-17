@@ -1,41 +1,41 @@
-{% assign items = page.recommended_posts %}
-{% if items and items.size > 0 %}
-    {% assign p4 = page.url | default: "/kr/" | slice: 0, 4 %}
-    {% assign lang = "kr" %}
-    {% if p4 == "/jp/" %}{% assign lang = "jp" %}
-    {% elsif p4 == "/en/" %}{% assign lang = "en" %}
+{% assign rec_items = page.recommended_posts %}
+{% if rec_items and rec_items.size > 0 %}
+    {% assign rec_prefix = page.url | default: "/kr/" | slice: 0, 4 %}
+    {% assign rec_lang = "kr" %}
+    {% if rec_prefix == "/jp/" %}{% assign rec_lang = "jp" %}
+    {% elsif rec_prefix == "/en/" %}{% assign rec_lang = "en" %}
     {% endif %}
 
-    <br><br>
+    <br>
 
     <div class="related-posts">
-        {% case lang %}
+        {% case rec_lang %}
             {% when "jp" %}<blockquote class="brown-quote"><p>📌 <b>関連資料</b></p></blockquote>
             {% when "en" %}<blockquote class="brown-quote"><p>📌 <b>Related Articles</b></p></blockquote>
             {% else %}<blockquote class="brown-quote"><p>📌 <b>함께 보면 좋은 글</b></p></blockquote>
         {% endcase %}
 
         <ul class="related-posts__list">
-            {% for raw_ref in items %}
-                {% assign ref = raw_ref | strip %}
-                {% assign target = site.pages | where: "url", ref | first %}
-                {% unless target %}
-                    {% assign target = site.pages | where: "permalink", ref | first %}
+            {% for rec_raw_ref in rec_items %}
+                {% assign rec_ref = rec_raw_ref | strip %}
+                {% assign rec_target = site.pages | where: "url", rec_ref | first %}
+                {% unless rec_target %}
+                    {% assign rec_target = site.pages | where: "permalink", rec_ref | first %}
                 {% endunless %}
-                {% unless target %}
-                    {% assign target = site.documents | where: "url", ref | first %}
+                {% unless rec_target %}
+                    {% assign rec_target = site.documents | where: "url", rec_ref | first %}
                 {% endunless %}
-                {% unless target %}
-                    {% assign target = site.documents | where: "permalink", ref | first %}
+                {% unless rec_target %}
+                    {% assign rec_target = site.documents | where: "permalink", rec_ref | first %}
                 {% endunless %}
 
                 <li>
-                    {% if target %}
-                        <a href="{{ target.url | relative_url }}">{{ target.title }}{% if target.subtitle %} - <span>{{ target.subtitle }}</span>{% endif %}</a>
+                    {% if rec_target %}
+                        <a href="{{ rec_target.url | relative_url }}">{{ rec_target.title }}{% if rec_target.subtitle %} - <span>{{ rec_target.subtitle }}</span>{% endif %}</a>
                     {% else %}
-                        <a href="{{ ref | relative_url }}">{{ ref }}</a>
+                        <a href="{{ rec_ref | relative_url }}">{{ rec_ref }}</a>
                     {% endif %}
-                </li>                
+                </li>
             {% endfor %}
         </ul>
     </div>

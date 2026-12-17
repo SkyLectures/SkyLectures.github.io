@@ -2,12 +2,13 @@
 layout: page
 lang: en
 permalink: /en/materials/f02-linux
-title: Linux
-description: 
+title: "Linux"
+description: >-
+    Learn the Linux operating system—from the filesystem, shell commands, and user/permission management to process and service control, networking, shell scripting, and system security—for servers and development environments.
 hide_description: false
 categories: [materials, linux]
-tags:
-recommended_posts:
+tags: []
+recommended_posts: []
 qna: false
 ---
 * toc

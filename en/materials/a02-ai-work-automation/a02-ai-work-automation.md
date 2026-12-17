@@ -2,12 +2,13 @@
 layout: page
 lang: en
 permalink: /en/materials/a02-ai-work-automation
-title: AI Work Automation
-description: 
+title: "AI Work Automation"
+description: >-
+    Learn AI work automation techniques—from prompt engineering and no-code/low-code automation tools to building AI agent workflows—to streamline repetitive tasks and maximize workplace productivity.
 hide_description: false
 categories: [materials, ai-work-automation]
-tags:
-recommended_posts:
+tags: []
+recommended_posts: []
 qna: false
 ---
 * toc
