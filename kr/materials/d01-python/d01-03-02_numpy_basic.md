@@ -1,7 +1,7 @@
 ---
 layout: page
 lang: kr
-permalink: /materials/d01-01-05_numpy
+permalink: /kr/materials/d01-03-02_numpy_basic
 title: "Numpy"
 description: >-
     파이썬의 외부 라이브러리 중 수치 연산을 위해 가장 흔히 사용되는 Numpy 라이브러리에 대하여 살펴봅니다.

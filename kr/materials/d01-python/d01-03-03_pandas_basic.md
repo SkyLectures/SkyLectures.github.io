@@ -1,7 +1,7 @@
 ---
 layout: page
 lang: kr
-permalink: /materials/d01-01-06_pandas
+permalink: /kr/materials/d01-03-03_pandas_basic
 title: "Pandas"
 description: >-
     파이썬의 외부 라이브러리 중 데이터 처리를 위해 가장 흔히 사용되는 Pandas 라이브러리에 대하여 살펴봅니다.

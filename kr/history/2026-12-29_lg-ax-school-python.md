@@ -5,8 +5,7 @@ permalink: /kr/history/2026-12-29_lg-ax-school-python
 title: "AI 융합가(R&D) 과정 1회차: 파이썬 기초 파트"
 description: >-
     코딩 미경험자 대상으로 파이썬 기초부터 시작하여 제품 개발(R&D) 업무를 직접 해 보며 번거로운 지점을 찾고, 데이터로 근거를 세우며,<br>
-    그 업무를 돕는 AI 에이전트를 구현·운영할 수 있는 실무 투입 가능한 2년차 역량의 도메인 전문 인재 양성 과정 중에서<br>
-    파이썬 기초와 라이브러리의 활용 부분을 다룹니다.
+    그 업무를 돕는 AI 에이전트를 구현·운영할 수 있는 실무 투입 가능한 2년차 역량의 도메인 전문 인재 양성 과정 중에서 파이썬 기초와 라이브러리의 활용 부분을 다룹니다.
 hide_description: false
 categories: [history]
 tags: []
@@ -85,8 +84,9 @@ qna: false
 
 - **주요 내용: NumPy 기초, pandas 시작하기 (읽기·선택·조건 필터)**
 
-- [Numpy 기초](/{{page.lang}}/materials/d01-03-02_numpy)
-- [Pandas 기초](/{{page.lang}}/materials/d01-03-03_pandas)
+- [파이썬 표준 라이브러리 기초](/{{page.lang}}/materials/d01-03-01_python-library_basic)
+- [Numpy 기초](/{{page.lang}}/materials/d01-03-02_numpy_basic)
+- [Pandas 기초](/{{page.lang}}/materials/d01-03-03_pandas_basic)
 
 
 ## 1월 7일 (8H)

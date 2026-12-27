@@ -1,7 +1,7 @@
 ---
 layout: page
 lang: kr
-permalink: /materials/d01-01-04_python-library
+permalink: /kr/materials/d01-03-01_python-library_basic
 title: "파이썬 표준 라이브러리"
 description: >-
     파이썬이 자체적으로 내장하고 있는 표준 라이브러리를 살펴봅니다.
