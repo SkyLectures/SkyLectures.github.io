@@ -1,7 +1,7 @@
 ---
 layout: page
 lang: kr
-permalink: /kr/materials/d01-02-08_conditional-statements
+permalink: /kr/materials/d01-02-08_conditional-statements_basic
 title: "조건문"
 description: >-
     if·elif·else로 조건을 평가해 임계치 판정, 예외 차단, 상태별 실행 경로를 나누는 핵심 분기 구문인 조건문에 대하여 학습합니다.

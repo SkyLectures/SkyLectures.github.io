@@ -1,7 +1,7 @@
 ---
 layout: page
 lang: kr
-permalink: /kr/materials/d01-02-03_string-handling
+permalink: /kr/materials/d01-02-03_string-handling_basic
 title: "문자열 다루기"
 description: >-
     유니코드 문자열(str)의 불변성과 인덱싱·슬라이싱부터 주요 메서드, f-string 포맷팅, 인코딩·디코딩까지 예제를 통해 학습합니다.

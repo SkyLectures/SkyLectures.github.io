@@ -1,7 +1,7 @@
 ---
 layout: page
 lang: kr
-permalink: /kr/materials/d01-02-02_primitive-data-types
+permalink: /kr/materials/d01-02-02_primitive-data-types_basic
 title: "파이썬 기본 자료형"
 description: >-
     파이썬이 제공하는 기본 자료형(단일 값 중심 내장 타입)의 특징과 불변성, 실무 주의점을 핵심 예제 중심으로 빠르게 정리합니다.

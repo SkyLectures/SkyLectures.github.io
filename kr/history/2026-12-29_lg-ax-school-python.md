@@ -40,14 +40,14 @@ qna: false
 - [파이썬 개요](/{{page.lang}}/materials/d01-01-01_python-overview)
 - [개발 환경 구축](/{{page.lang}}/materials/d01-01-02_virtual-environment)
 - [값의 처리와 변수](/{{page.lang}}/materials/d01-02-01_variables)
-- [기본 자료형](/{{page.lang}}/materials/d01-02-02_primitive-data-types)
+- [기본 자료형(입문)](/{{page.lang}}/materials/d01-02-02_primitive-data-types_beginner) / [기본 자료형(기초)](/{{page.lang}}/materials/d01-02-02_primitive-data-types_basic)
 
 
 ## 12월30일 (8H)
 
 - **주요 내용: 문자열 다루기, 리스트·튜플·딕셔너리·집합 — 부품·시험 기록을 딕셔너리로 표현하기**
 
-- [문자열 다루기](/{{page.lang}}/materials/d01-02-03_string-handling)
+- [문자열 다루기(입문)](/{{page.lang}}/materials/d01-02-03_string-handling_beginner) / [문자열 다루기](/{{page.lang}}/materials/d01-02-03_string-handling_basic)
 - [리스트](/{{page.lang}}/materials/d01-02-04_list)
 - [튜플](/{{page.lang}}/materials/d01-02-05_tuple)
 - [딕셔너리](/{{page.lang}}/materials/d01-02-06_dictionary)
@@ -58,8 +58,8 @@ qna: false
 
 - **주요 내용: 조건문, 반복문, 컴프리헨션 — 측정값을 기준과 비교해 합격·불합격 나누기**
 
-- [조건문](/{{page.lang}}/materials/d01-02-08_conditional-statements)
-- [반복문](/{{page.lang}}/materials/d01-02-09_loops)
+- [조건문(입문)](/{{page.lang}}/materials/d01-02-08_conditional-statements_beginner) / [조건문(기초)](/{{page.lang}}/materials/d01-02-08_conditional-statements_basic)
+- [반복문(입문)](/{{page.lang}}/materials/d01-02-09_loops_beginner) / [반복문(기초)](/{{page.lang}}/materials/d01-02-09_loops_basic)
 - [컴프리헨션](/{{page.lang}}/materials/d01-02-10_comprehensions)
 
 
@@ -67,16 +67,16 @@ qna: false
 
 - **주요 내용: 함수, 모듈 — 여러 건의 시험 기록을 한 번에 처리하는 함수 만들기**
 
-- [함수(기초)](/{{page.lang}}/materials/d01-02-11_function_basic) / [함수(중급)](/{{page.lang}}/materials/d01-02-11_function_intermediate)
-- [모듈(기초)](/{{page.lang}}/materials/d01-02-12_module_basic) / [모듈(중급)](/{{page.lang}}/materials/d01-02-12_module_intermediate)
+- [함수(입문)](/{{page.lang}}/materials/d01-02-11_function_beginner) / [함수(기초)](/{{page.lang}}/materials/d01-02-11_function_basic) / [함수(중급)](/{{page.lang}}/materials/d01-02-11_function_intermediate)
+- [모듈(입문)](/{{page.lang}}/materials/d01-02-12_module_beginner) / [모듈(기초)](/{{page.lang}}/materials/d01-02-12_module_basic) / [모듈(중급)](/{{page.lang}}/materials/d01-02-12_module_intermediate)
 
 ## 1월 5일 (8H)
 
 - **주요 내용: 파일(CSV)·JSON·예외 처리, 클래스 맛보기, 종합 실습**
 
-- [파일 다루기(기초)](/{{page.lang}}/materials/d01-02-13_file-handling_basic) / [파일 다루기(중급)](/{{page.lang}}/materials/d01-02-13_file-handling_basic)
-- [예외 처리(기초)](/{{page.lang}}/materials/d01-02-14_exception_basic) / [예외 처리(중급)](/{{page.lang}}/materials/d01-02-14_exception_basic)
-- [클래스(기초)](/{{page.lang}}/materials/d01-02-15_class_basic) / [클래스(중급)](/{{page.lang}}/materials/d01-02-15_class_basic)
+- [파일 다루기(기초)](/{{page.lang}}/materials/d01-02-13_file-handling_basic) / [파일 다루기(중급)](/{{page.lang}}/materials/d01-02-13_file-handling_intermediate)
+- [예외 처리(입문)](/{{page.lang}}/materials/d01-02-14_exception_beginner) / [예외 처리(기초)](/{{page.lang}}/materials/d01-02-14_exception_basic) / [예외 처리(중급)](/{{page.lang}}/materials/d01-02-14_exception_intermediate)
+- [클래스(입문)](/{{page.lang}}/materials/d01-02-15_class_beginner) / [클래스(기초)](/{{page.lang}}/materials/d01-02-15_class_basic) / [클래스(중급)](/{{page.lang}}/materials/d01-02-15_class_intermediate)
 - [JSON 파일 다루기](/{{page.lang}}/materials/d01-02-17_json-file-handling)
 - [파이썬 기초 통합 실습](/{{page.lang}}/materials/d01-02-16_integrated-practicum)
 

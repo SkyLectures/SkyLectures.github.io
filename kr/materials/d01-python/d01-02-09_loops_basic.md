@@ -1,7 +1,7 @@
 ---
 layout: page
 lang: kr
-permalink: /kr/materials/d01-02-09_loops
+permalink: /kr/materials/d01-02-09_loops_basic
 title: "반복문"
 description: >-
     정해진 컬렉션이나 조건이 충족되는 동안 동일한 처리 블록을 되풀이해, 대량 데이터 순회와 상태 수렴을 자동화하는 제어문인 반복문에 대하여 학습합니다.
