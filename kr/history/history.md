@@ -23,7 +23,7 @@ qna: false
 # 강의 이력 (3,607H)
 
 ## 2026 (461H)
-- [(12.01~12.04) 사무자동화 AI 리터러시 + 예지보전 제조AI 기초 교육(30H)](/{{page.lang}}/history/2026-12-01-HRDK_AiLiteracyManufaturingAi)
+- [(12.01~12.04) 사무자동화 AI 리터러시 + 예지보전 제조AI 기초 교육(30H)](/{{page.lang}}/history/2026-12-01_hrdk-ai-literacy-and-manufaturing-ai)
 - [(11.09~11.11) 제조 산업과 AI 활용: 일반6차(21H)](/{{page.lang}}/history/2026-11-09-KPC_ManufaturingAi)
 - [(10.26~10.28) 사업재편을 위한 AI 전환 전략 및 과제발굴 2차(18H)](/{{page.lang}}/history/2026-10-26-KPC_ManufaturingAi)
 - [(10.12~10.14) 사업재편을 위한 AI 전환 전략 및 과제발굴 1차(18H)](/{{page.lang}}/history/2026-10-12-KPC_ManufaturingAi)

@@ -17,77 +17,68 @@ qna: false
 
 <div class="split-content">
 <div class="split-content-element" markdown="1">
-<span class="split-content-title-green">AI 기초·개요</span>
-- [AI 개요 및 기술 지형](/kr/materials/a01-01-01_ai-overview)
-- AI 작동 원리와 학습 패러다임 <img src="/assets/icons/icon-progressing-blue-kr.svg" style="height: 16px; vertical-align: middle;">
-- AI 데이터와 성능 평가의 기초 <img src="/assets/icons/icon-ready-green-kr.svg" style="height: 16px; vertical-align: middle;">
-- [AI 시스템의 End-to-End 개발 공정](/kr/materials/a01-01-04_ai-development-process)
+<span class="split-content-title-blue">파이썬 기초 및 라이브러리</span>
+- [파이썬 개요](/{{page.lang}}/materials/d01-01-01_python-overview)
+- [가상환경 설정](/{{page.lang}}/materials/d01-01-02_virtual-environment)
+- [파이썬 기초 문법](/{{page.lang}}/materials/d01-01-03_python-basic)
+- [파이썬 표준 라이브러리](/{{page.lang}}/materials/d01-01-04_python-library)
+- [Numpy](/{{page.lang}}/materials/d01-01-05_numpy)
+- [Pandas](/{{page.lang}}/materials/d01-01-06_pandas)
+- [Matplotlib](/{{page.lang}}/materials/d01-01-07_matplotlib)
+- [Seaborn](/{{page.lang}}/materials/d01-01-08_seaborn)
 </div>
 <div class="split-content-element" markdown="1">
-<span class="split-content-title-green">머신러닝·영상처리</span>
-- 실시간 IT 테크 분석 리포트 에이전트
-- SQLite Market Data Collector
+<span class="split-content-title-green">파이썬 중급 문법</span>
+- [값의 처리와 변수](/{{page.lang}}/materials/S01-01-01-01_01-PythonOverview)
+- [연산자](/{{page.lang}}/materials/S01-01-01-01_01-PythonOverview)
+- [자료형](/{{page.lang}}/materials/S01-01-01-01_01-PythonOverview)
+- [Sequence 자료형](/{{page.lang}}/materials/S01-01-01-01_01-PythonOverview)
+- [Mapping & Set 자료형](/{{page.lang}}/materials/S01-01-01-01_01-PythonOverview)
+- [제어문](/{{page.lang}}/materials/S01-01-01-01_01-PythonOverview)
+- [예외처리](/{{page.lang}}/materials/S01-01-01-01_01-PythonOverview)
+- [함수](/{{page.lang}}/materials/S01-01-01-01_01-PythonOverview)
+- [내장함수](/{{page.lang}}/materials/S01-01-01-01_01-PythonOverview)
+- [클래스](/{{page.lang}}/materials/S01-01-01-01_01-PythonOverview)
+- [모듈과 패키지](/{{page.lang}}/materials/S01-01-01-01_01-PythonOverview)
+- [입출력](/{{page.lang}}/materials/S01-01-01-01_01-PythonOverview)
+- [파일처리](/{{page.lang}}/materials/S01-01-01-01_01-PythonOverview)
+- [정규표현식](/{{page.lang}}/materials/S01-01-01-01_01-PythonOverview)
+- [Under Bar의 이해](/{{page.lang}}/materials/S01-01-01-01_01-PythonOverview)
 </div>
 <div class="split-content-element" markdown="1">
-<span class="split-content-title-green">딥러닝·비전 모델</span>
-- 실시간 IT 테크 분석 리포트 에이전트
-- SQLite Market Data Collector
+<span class="split-content-title-red">파이썬 고급 문법</span>
+
 </div>
 </div>
 
 
 <div class="split-content">
 <div class="split-content-element" markdown="1">
-<span class="split-content-title-green">강화학습</span>
-- [AiDA Stocks](/Development/DM01-01-AiDA_Stocks)
-- [AiDA AI Company](/Development/DM01-02-AiDA_AI_Company)
+<span class="split-content-title-green">그래픽 유저 인터페이스(GUI)</span>
+
 </div>
 <div class="split-content-element" markdown="1">
-<span class="split-content-title-red">생성형 AI</span>
-- 실시간 IT 테크 분석 리포트 에이전트
-- SQLite Market Data Collector
+<span class="split-content-title-purple">파이썬 기반 게임 개발 기초</span>
+
 </div>
 <div class="split-content-element" markdown="1">
-<span class="split-content-title-red">자연어처리·LLM</span>
-- 실시간 IT 테크 분석 리포트 에이전트
-- SQLite Market Data Collector
+<span class="split-content-title-green">파이썬 기반 Web 개발 기초</span>
+
 </div>
 </div>
 
 
 <div class="split-content">
 <div class="split-content-element" markdown="1">
-<span class="split-content-title-red">Physical AI·엣지컴퓨팅</span>
-- [AiDA Stocks](/Development/DM01-01-AiDA_Stocks)
-- [AiDA AI Company](/Development/DM01-02-AiDA_AI_Company)
-</div>
-<div class="split-content-element" markdown="1">
-<span class="split-content-title-red">음성인식·오디오</span>
-- 실시간 IT 테크 분석 리포트 에이전트
-- SQLite Market Data Collector
-</div>
-<div class="split-content-element" markdown="1">
-<span class="split-content-title-blue">AI 윤리·보안·SW 테스트</span>
-- 실시간 IT 테크 분석 리포트 에이전트
-- SQLite Market Data Collector
-</div>
-</div>
+<span class="split-content-title-purple">dJango</span>
 
+</div>
+<div class="split-content-element" markdown="1">
+<span class="split-content-title-purple">Flask</span>
 
-<div class="split-content">
-<div class="split-content-element" markdown="1">
-<span class="split-content-title-purple">AI 솔루션 구축</span>
-- [AiDA Stocks](/Development/DM01-01-AiDA_Stocks)
-- [AiDA AI Company](/Development/DM01-02-AiDA_AI_Company)
 </div>
 <div class="split-content-element" markdown="1">
-<span class="split-content-title-purple">AI 솔루션 구축</span>
-- 실시간 IT 테크 분석 리포트 에이전트
-- SQLite Market Data Collector
-</div>
-<div class="split-content-element" markdown="1">
-<span class="split-content-title-purple">AI 솔루션 구축</span>
-- 실시간 IT 테크 분석 리포트 에이전트
-- SQLite Market Data Collector
+<span class="split-content-title-purple">FastAPI</span>
+
 </div>
 </div>

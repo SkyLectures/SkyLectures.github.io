@@ -9,7 +9,7 @@ hide_description: false
 categories: [materials, ai]
 tags: [ai, llm]
 recommended_posts:
-qna: false
+qna: true
 ---
 * toc
 {:toc}
@@ -20,7 +20,7 @@ qna: false
 
 <div class="insert-image">
     <img style="width: 700px;" src="/assets/images/contents/a01/{{page.lang}}/a01-01-04_ai-development-process-01.jpg">
-    <span style="width: 760px;" class="caption">(Source: Sky Lectures / AiDALab, Redrawing with AI)</span><br>
+    <span style="width: 760px;" class="caption">(Source: Sky Lectures / AiDALab, Redrawing with AI (Gemini))</span><br>
 </div>
 
 

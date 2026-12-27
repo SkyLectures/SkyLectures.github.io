@@ -23,7 +23,7 @@ qna: false
 # 講義実績 (3,607H)
 
 ## 2026 (461H)
-- [(12.01~12.04) オフィス自動化AIリテラシー＋予知保全・製造AI基礎教育(30H)](/{{page.lang}}/history/2026-12-01-HRDK_AiLiteracyManufaturingAi)
+- [(12.01~12.04) オフィス自動化AIリテラシー＋予知保全・製造AI基礎教育(30H)](/{{page.lang}}/history/2026-12-01_hrdk-ai-literacy-and-manufaturing-ai)
 - [(11.09~11.11) 製造産業とAIの活用：一般第6回(21H)](/{{page.lang}}/history/2026-11-09-KPC_ManufaturingAi)
 - [(10.26~10.28) 事業再編に向けたAI転換戦略および課題発掘 第2回(18H)](/{{page.lang}}/history/2026-10-26-KPC_ManufaturingAi)
 - [(10.12~10.14) 事業再編に向けたAI転換戦略および課題発掘 第1回(18H)](/{{page.lang}}/history/2026-10-12-KPC_ManufaturingAi)

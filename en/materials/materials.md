@@ -48,11 +48,13 @@ qna: false
 <div class="split-content-element" markdown="1">
 <span class="split-content-title-green">[Python ⮕](/{{page.lang}}/materials/d01-python)</span>
 - Python Fundamentals / Intermediate / Advanced
+- Python-based GUI development
+- Development of Python-based web services (DJango·Flask·FastAPI)
+- Fundamentals of Python-Based Game Development
 </div>
 <div class="split-content-element" markdown="1">
 <span class="split-content-title-green">[Web Development ⮕](/{{page.lang}}/materials/d02-web-dev)</span>
 - Web Service Fundamentals
-- Web Service (DJango·Flask·FastAPI)
 - Node.JS·Next.JS·TypeScript·React
 - LLM App(Streamit·LangChain·Vector DB)
 - Semantic Search·Hybrid Search

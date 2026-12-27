@@ -46,7 +46,7 @@ qna: false
 <div class="split-content">
 <div class="split-content-element" markdown="1">
 <span class="split-content-title-green">2026年 講義・メンタリング日程</span>
-- <span class="str-btn str-btn--status str-btn--done">完了</span> [(12.01~04) オフィス自動化AIリテラシー + 製造AI基礎教育(30H)](/{{page.lang}}/history/2026-12-01-HRDK_AiLiteracyManufaturingAi)
+- <span class="str-btn str-btn--status str-btn--done">完了</span> [(12.01~04) オフィス自動化AIリテラシー + 製造AI基礎教育(30H)](/{{page.lang}}/history/2026-12-01_hrdk-ai-literacy-and-manufaturing-ai)
 - <span class="str-btn str-btn--status str-btn--done">完了</span> [(11.09~11) 製造産業とAIの活用：一般第6回(21H)](/{{page.lang}}/history/2026-11-09-KPC_ManufaturingAi)
 - <span class="str-btn str-btn--status str-btn--done">完了</span> [(10.26~28) 事業再編に向けたAI転換戦略 + 課題発掘 第2回(18H)](/{{page.lang}}/history/2026-10-26-KPC_ManufaturingAi)
 - <span class="str-btn str-btn--status str-btn--done">完了</span> [(10.12~14) 事業再編に向けたAI転換戦略 + 課題発掘 第1回(18H)](/{{page.lang}}/history/2026-10-12-KPC_ManufaturingAi)

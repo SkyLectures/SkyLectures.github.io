@@ -89,6 +89,34 @@
             background-color: transparent;
         }
     }
+
+    /* 투명한 테이블 */
+    table.table-ghost {
+        all: revert;
+        display: table;
+        width: 100%;
+        border-collapse: separate;
+        border-spacing: 0 0.5rem;
+        background: transparent !important;
+        border: 0 !important;
+        box-shadow: none !important;
+        text-align: left !important;
+    }
+
+    table.table-ghost :is(caption, thead, tbody, tfoot, tr, th, td, [class*="row-header"]) {
+        background: transparent !important;
+        background-image: none !important;
+        border: 0 !important;
+        box-shadow: none !important;
+        font-weight: 400 !important;
+        text-align: left !important;
+    }
+
+    table.table-ghost :is(th, td) {
+        display: table-cell;
+        vertical-align: top;
+        padding: 0.5rem 0.75rem;
+    }
 }
 
 .page-header {

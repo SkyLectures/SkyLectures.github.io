@@ -9,7 +9,7 @@ hide_description: false
 categories: [materials, ai]
 tags: [ai, llm]
 recommended_posts: []
-qna: false
+qna: true
 ---
 * toc
 {:toc}
@@ -28,7 +28,7 @@ qna: false
 
 <div class="insert-image" style="text-align: center;">
     <img style="width: 700px;" src="/assets/images/contents/a01/{{page.lang}}/a01-01-01_ai-overview-01.jpg">
-    <span style="width: 760px;" class="caption">(Source: Sky Lectures / AiDALab, Redrawing with AI)</span><br>
+    <span style="width: 760px;" class="caption">(Source: Sky Lectures / AiDALab, Redrawing with AI (Gemini))</span><br>
 </div>
 
 > 흔히 볼 수 있는 두루뭉술한 인공지능의 정의를 생각하게 되면 산업에서의 적용은 오히려 어려워짐<br>
@@ -56,7 +56,7 @@ qna: false
 
     <div class="insert-image" style="text-align: center;">
         <img style="width: 900px;" src="/assets/images/contents/a01/{{page.lang}}/a01-01-01_ai-overview-02.jpg">
-        <span style="width: 840px;" class="caption">(Source: Sky Lectures / AiDALab, Redrawing with AI)</span><br>
+        <span style="width: 840px;" class="caption">(Source: Sky Lectures / AiDALab, Redrawing with AI (Gemini))</span><br>
     </div>
 
 - **그렇다면 비 기계적인 부분(사고과정)은 어떻게?**
@@ -93,7 +93,7 @@ qna: false
 
     <div class="insert-image" style="text-align: center;">
         <img style="width: 900px;" src="/assets/images/contents/a01/{{page.lang}}/a01-01-01_ai-overview-03.jpg">
-        <span style="width: 840px;" class="caption">(Source: Sky Lectures / AiDALab, Redrawing with AI)</span><br>
+        <span style="width: 840px;" class="caption">(Source: Sky Lectures / AiDALab, Redrawing with AI (Gemini))</span><br>
     </div>
 
 <br>

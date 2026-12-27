@@ -46,7 +46,7 @@ qna: false
 <div class="split-content">
 <div class="split-content-element" markdown="1">
 <span class="split-content-title-green">2026 Lecture/Mentoring Schedule</span>
-- <span class="str-btn str-btn--status str-btn--done">Done</span> [(12.01~04) Office Automation AI Literacy + Manufacturing AI Fundamentals(30H)](/{{page.lang}}/history/2026-12-01-HRDK_AiLiteracyManufaturingAi)
+- <span class="str-btn str-btn--status str-btn--done">Done</span> [(12.01~04) Office Automation AI Literacy + Manufacturing AI Fundamentals(30H)](/{{page.lang}}/history/2026-12-01_hrdk-ai-literacy-and-manufaturing-ai)
 - <span class="str-btn str-btn--status str-btn--done">Done</span> [(11.09~11) AI Applications in the Manufacturing Industry: General Session 6(21H)](/{{page.lang}}/history/2026-11-09-KPC_ManufaturingAi)
 - <span class="str-btn str-btn--status str-btn--done">Done</span> [(10.26~28) AI Transformation Strategy & Use-Case Identification for Business Restructuring: Session 2(18H)](/{{page.lang}}/history/2026-10-26-KPC_ManufaturingAi)
 - <span class="str-btn str-btn--status str-btn--done">Done</span> [(10.12~14) AI Transformation Strategy & Use-Case Identification for Business Restructuring: Session 1(18H)](/{{page.lang}}/history/2026-10-12-KPC_ManufaturingAi)

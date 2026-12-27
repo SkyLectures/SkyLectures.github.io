@@ -242,40 +242,6 @@ blockquote {
         margin-bottom: 0 !important;
     }
 
-    &.common-quote {
-        border: 1px solid #fae058;
-        border-left: 5px solid #fae058;
-        border-right: 5px solid #daa749;
-        border-bottom: 1px solid #daa749;
-        background-color: #fffcee;
-    }
-
-    &.expert-quote {
-        border: 1px solid #f3989d;
-        border-left: 5px solid #f3989d;
-        border-right: 5px solid #b64e53;
-        border-bottom: 2px solid #b64e53;
-        background-color: #fff0f1;
-    }
-
-    &.summary-quote {
-        border: 1px solid #91ebb3;
-        border-left: 5px solid #91ebb3;
-        border-right: 5px solid #56b85a;
-        border-bottom: 2px solid #56b85a;
-        background-color: #e7f8e9;
-    }        
-
-    &.about-quote {
-        border: 1px solid #88bbdd;
-        border-left: 5px solid #88bbdd;
-        border-right: 5px solid #5588dd;
-        border-bottom: 2px solid #5588dd;
-        background-color: #ddeeff;
-        font-size: 2rem;
-        font-weight: bold;
-    }
-
     &.gray-quote {
         border: 1px solid #ccc;
         border-left: 5px solid #ccc;
@@ -292,13 +258,13 @@ blockquote {
         background-color: #fffcee;
     }
 
-    &.pink-quote {
-        border: 1px solid #f3989d;
-        border-left: 5px solid #f3989d;
-        border-right: 5px solid #b64e53;
-        border-bottom: 2px solid #b64e53;
-        background-color: #fff0f1;
-    }
+    &.brown-quote {
+        border: 1px solid #c99a5c;
+        border-left: 5px solid #c99a5c;
+        border-right: 5px solid #8f5d1b;
+        border-bottom: 2px solid #8f5d1b;
+        background-color: #faeddd;
+    }        
 
     &.green-quote {
         border: 1px solid #91ebb3;
@@ -308,6 +274,16 @@ blockquote {
         background-color: #e7f8e9;
     }        
 
+    &.blue-quote {
+        border: 1px solid #88bbdd;
+        border-left: 5px solid #88bbdd;
+        border-right: 5px solid #5588dd;
+        border-bottom: 2px solid #5588dd;
+        background-color: #ddeeff;
+        font-size: 2rem;
+        font-weight: bold;
+    }
+
     &.purple-quote {
         border: 1px solid #c58ae0;
         border-left: 5px solid #c58ae0;
@@ -316,21 +292,12 @@ blockquote {
         background-color: #edddf5;
     }        
 
-    &.brown-quote {
-        border: 1px solid #c99a5c;
-        border-left: 5px solid #c99a5c;
-        border-right: 5px solid #8f5d1b;
-        border-bottom: 2px solid #8f5d1b;
-        background-color: #faeddd;
-    }        
-
-    &.notice-quote {
-        border: 1px solid lightgray;
-        border-left: 5px solid lightgray;
-        border-right: 5px solid darkgray;
-        border-bottom: 2px solid darkgray;
-        background-color: #fff;
-        padding: 10px 20px 0px 20px;
+    &.pink-quote {
+        border: 1px solid #f3989d;
+        border-left: 5px solid #f3989d;
+        border-right: 5px solid #b64e53;
+        border-bottom: 2px solid #b64e53;
+        background-color: #fff0f1;
     }
 }
 

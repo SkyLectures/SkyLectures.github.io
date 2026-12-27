@@ -23,7 +23,7 @@ qna: false
 # Teaching Experience (3,607H)
 
 ## 2026 (461H)
-- [(12.01~12.04) Office Automation AI Literacy + Predictive Maintenance & Manufacturing AI Fundamentals(30H)](/{{page.lang}}/history/2026-12-01-HRDK_AiLiteracyManufaturingAi)
+- [(12.01~12.04) Office Automation AI Literacy + Predictive Maintenance & Manufacturing AI Fundamentals(30H)](/{{page.lang}}/history/2026-12-01_hrdk-ai-literacy-and-manufaturing-ai)
 - [(11.09~11.11) AI Applications in the Manufacturing Industry: General Session 6(21H)](/{{page.lang}}/history/2026-11-09-KPC_ManufaturingAi)
 - [(10.26~10.28) AI Transformation Strategy & Use-Case Identification for Business Restructuring: Session 2(18H)](/{{page.lang}}/history/2026-10-26-KPC_ManufaturingAi)
 - [(10.12~10.14) AI Transformation Strategy & Use-Case Identification for Business Restructuring: Session 1(18H)](/{{page.lang}}/history/2026-10-12-KPC_ManufaturingAi)

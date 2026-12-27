@@ -47,11 +47,13 @@ qna: false
 <div class="split-content-element" markdown="1">
 <span class="split-content-title-green">[파이썬 ⮕](/{{page.lang}}/materials/d01-python)</span>
 - 파이썬 기초·중급·고급
+- 파이썬 기반 GUI 개발
+- 파이썬 기반 웹서비스 개발 (DJango·Flask·FastAPI)
+- 파이썬 기반 게임 개발 기초
 </div>
 <div class="split-content-element" markdown="1">
 <span class="split-content-title-green">[웹 개발 ⮕](/{{page.lang}}/materials/d02-web-dev)</span>
 - Web Service 기초
-- Web Service (DJango·Flask·FastAPI)
 - Node.JS·Next.JS·TypeScript·React
 - LLM 연동 앱(Streamit·LangChain·Vector DB)
 - Semantic Search·Hybrid Search

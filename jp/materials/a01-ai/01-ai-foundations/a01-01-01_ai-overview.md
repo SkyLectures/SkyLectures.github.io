@@ -9,7 +9,7 @@ hide_description: false
 categories: [materials]
 tags: [ai]
 recommended_posts: []
-qna: false
+qna: true
 ---
 * toc
 {:toc}
@@ -28,7 +28,7 @@ qna: false
 
 <div class="insert-image" style="text-align: center;">
     <img style="width: 700px;" src="/assets/images/contents/a01/{{page.lang}}/a01-01-01_ai-overview-01.jpg">
-    <span style="width: 760px;" class="caption">(Source: Sky Lectures / AiDALab, Redrawing with AI)</span><br>
+    <span style="width: 760px;" class="caption">(Source: Sky Lectures / AiDALab, Redrawing with AI (Gemini))</span><br>
 </div>
 
 > あいまいなイメージのままAIを捉えると、かえって仕事や現場で使いにくくなります。<br>
@@ -56,7 +56,7 @@ qna: false
 
     <div class="insert-image" style="text-align: center;">
         <img style="width: 900px;" src="/assets/images/contents/a01/{{page.lang}}/a01-01-01_ai-overview-02.jpg">
-        <span style="width: 840px;" class="caption">(Source: Sky Lectures / AiDALab, Redrawing with AI)</span><br>
+        <span style="width: 840px;" class="caption">(Source: Sky Lectures / AiDALab, Redrawing with AI (Gemini))</span><br>
     </div>
 
 - **では、機械的ではない部分（考えるプロセス）はどうするのか？**
@@ -93,7 +93,7 @@ qna: false
 
     <div class="insert-image" style="text-align: center;">
         <img style="width: 900px;" src="/assets/images/contents/a01/{{page.lang}}/a01-01-01_ai-overview-03.jpg">
-        <span style="width: 840px;" class="caption">(Source: Sky Lectures / AiDALab, Redrawing with AI)</span><br>
+        <span style="width: 840px;" class="caption">(Source: Sky Lectures / AiDALab, Redrawing with AI (Gemini))</span><br>
     </div>
 
 <br>

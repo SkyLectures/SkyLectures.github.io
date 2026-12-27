@@ -48,11 +48,13 @@ qna: false
 <div class="split-content-element" markdown="1">
 <span class="split-content-title-green">[Python ⮕](/{{page.lang}}/materials/d01-python)</span>
 - Python基礎・中級・上級
+- PythonベースのGUI開発
+- PythonベースのWebサービス開発 (DJango·Flask·FastAPI)
+- Pythonベースのゲーム開発の基礎
 </div>
 <div class="split-content-element" markdown="1">
 <span class="split-content-title-green">[Web開発 ⮕](/{{page.lang}}/materials/d02-web-dev)</span>
 - Webサービス基礎
-- Webサービス (DJango・Flask・FastAPI)
 - Node.JS・Next.JS・TypeScript・React
 - LLM連携アプリ(Streamit·LangChain·Vector DB)
 - Semantic Search·Hybrid Search

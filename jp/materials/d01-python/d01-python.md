@@ -4,7 +4,7 @@ lang: jp
 permalink: /jp/materials/d01-python
 title: "Python"
 description: >-
-    変数・データ型・制御構文・関数やクラスなどの基本文法から、仮想環境・パッケージ管理、ファイル・データ処理、自動化スクリプトまで、開発やデータ・AI活用の土台となるPythonプログラミングを学びます。
+    変数やデータ型、制御文、関数・クラスなどの基礎文法から、仮想環境・パッケージ管理、ファイル・データ処理、自動化スクリプトまで、実務開発やAI・データ分析の土台となるPythonプログラミングを学びます。
 hide_description: false
 categories: [materials, python]
 tags: []
@@ -17,77 +17,68 @@ qna: false
 
 <div class="split-content">
 <div class="split-content-element" markdown="1">
-<span class="split-content-title-green">AI 기초·개요</span>
-- [AI 개요 및 기술 지형](/kr/materials/a01-01-01_ai-overview)
-- AI 작동 원리와 학습 패러다임 <img src="/assets/icons/icon-progressing-blue-kr.svg" style="height: 16px; vertical-align: middle;">
-- AI 데이터와 성능 평가의 기초 <img src="/assets/icons/icon-ready-green-kr.svg" style="height: 16px; vertical-align: middle;">
-- [AI 시스템의 End-to-End 개발 공정](/kr/materials/a01-01-04_ai-development-process)
+<span class="split-content-title-blue">Python基礎・ライブラリ</span>
+- [Pythonの概要](/{{page.lang}}/materials/d01-01-01_python-overview)
+- [仮想環境の設定](/{{page.lang}}/materials/d01-01-02_virtual-environment)
+- [Pythonの基本文法](/{{page.lang}}/materials/d01-01-03_python-basic)
+- [Python標準ライブラリ](/{{page.lang}}/materials/d01-01-04_python-library)
+- [NumPy](/{{page.lang}}/materials/d01-01-05_numpy)
+- [Pandas](/{{page.lang}}/materials/d01-01-06_pandas)
+- [Matplotlib](/{{page.lang}}/materials/d01-01-07_matplotlib)
+- [Seaborn](/{{page.lang}}/materials/d01-01-08_seaborn)
 </div>
 <div class="split-content-element" markdown="1">
-<span class="split-content-title-green">머신러닝·영상처리</span>
-- 실시간 IT 테크 분석 리포트 에이전트
-- SQLite Market Data Collector
+<span class="split-content-title-green">Python中級文法</span>
+- [値の扱いと変数](/{{page.lang}}/materials/S01-01-01-01_01-PythonOverview)
+- [演算子](/{{page.lang}}/materials/S01-01-01-01_01-PythonOverview)
+- [データ型](/{{page.lang}}/materials/S01-01-01-01_01-PythonOverview)
+- [Sequence型（シーケンス型）](/{{page.lang}}/materials/S01-01-01-01_01-PythonOverview)
+- [Mapping・Set型](/{{page.lang}}/materials/S01-01-01-01_01-PythonOverview)
+- [制御文](/{{page.lang}}/materials/S01-01-01-01_01-PythonOverview)
+- [例外処理](/{{page.lang}}/materials/S01-01-01-01_01-PythonOverview)
+- [関数](/{{page.lang}}/materials/S01-01-01-01_01-PythonOverview)
+- [組み込み関数](/{{page.lang}}/materials/S01-01-01-01_01-PythonOverview)
+- [クラス](/{{page.lang}}/materials/S01-01-01-01_01-PythonOverview)
+- [モジュールとパッケージ](/{{page.lang}}/materials/S01-01-01-01_01-PythonOverview)
+- [入出力](/{{page.lang}}/materials/S01-01-01-01_01-PythonOverview)
+- [ファイル処理](/{{page.lang}}/materials/S01-01-01-01_01-PythonOverview)
+- [正規表現](/{{page.lang}}/materials/S01-01-01-01_01-PythonOverview)
+- [アンダースコアの理解](/{{page.lang}}/materials/S01-01-01-01_01-PythonOverview)
 </div>
 <div class="split-content-element" markdown="1">
-<span class="split-content-title-green">딥러닝·비전 모델</span>
-- 실시간 IT 테크 분석 리포트 에이전트
-- SQLite Market Data Collector
+<span class="split-content-title-red">Python上級文法</span>
+
 </div>
 </div>
 
 
 <div class="split-content">
 <div class="split-content-element" markdown="1">
-<span class="split-content-title-green">강화학습</span>
-- [AiDA Stocks](/Development/DM01-01-AiDA_Stocks)
-- [AiDA AI Company](/Development/DM01-02-AiDA_AI_Company)
+<span class="split-content-title-green">グラフィカルユーザーインターフェース（GUI）</span>
+
 </div>
 <div class="split-content-element" markdown="1">
-<span class="split-content-title-red">생성형 AI</span>
-- 실시간 IT 테크 분석 리포트 에이전트
-- SQLite Market Data Collector
+<span class="split-content-title-purple">Pythonによるゲーム開発基礎</span>
+
 </div>
 <div class="split-content-element" markdown="1">
-<span class="split-content-title-red">자연어처리·LLM</span>
-- 실시간 IT 테크 분석 리포트 에이전트
-- SQLite Market Data Collector
+<span class="split-content-title-green">PythonによるWeb開発基礎</span>
+
 </div>
 </div>
 
 
 <div class="split-content">
 <div class="split-content-element" markdown="1">
-<span class="split-content-title-red">Physical AI·엣지컴퓨팅</span>
-- [AiDA Stocks](/Development/DM01-01-AiDA_Stocks)
-- [AiDA AI Company](/Development/DM01-02-AiDA_AI_Company)
-</div>
-<div class="split-content-element" markdown="1">
-<span class="split-content-title-red">음성인식·오디오</span>
-- 실시간 IT 테크 분석 리포트 에이전트
-- SQLite Market Data Collector
-</div>
-<div class="split-content-element" markdown="1">
-<span class="split-content-title-blue">AI 윤리·보안·SW 테스트</span>
-- 실시간 IT 테크 분석 리포트 에이전트
-- SQLite Market Data Collector
-</div>
-</div>
+<span class="split-content-title-purple">Django</span>
 
+</div>
+<div class="split-content-element" markdown="1">
+<span class="split-content-title-purple">Flask</span>
 
-<div class="split-content">
-<div class="split-content-element" markdown="1">
-<span class="split-content-title-purple">AI 솔루션 구축</span>
-- [AiDA Stocks](/Development/DM01-01-AiDA_Stocks)
-- [AiDA AI Company](/Development/DM01-02-AiDA_AI_Company)
 </div>
 <div class="split-content-element" markdown="1">
-<span class="split-content-title-purple">AI 솔루션 구축</span>
-- 실시간 IT 테크 분석 리포트 에이전트
-- SQLite Market Data Collector
-</div>
-<div class="split-content-element" markdown="1">
-<span class="split-content-title-purple">AI 솔루션 구축</span>
-- 실시간 IT 테크 분석 리포트 에이전트
-- SQLite Market Data Collector
+<span class="split-content-title-purple">FastAPI</span>
+
 </div>
 </div>
