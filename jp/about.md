@@ -15,8 +15,8 @@ qna: false
 {:toc}
 
 
-> 梁 碩桓（ヤン・ソクファン）
-{: .about-quote}
+> <span style="color: #09610c; font-weight: bold; font-size: 2rem;">梁 碩桓（ヤン・ソクファン）</span>
+{: .green-quote}
 
 ### 所属：AiDALab 代表（2020年〜現在）
 

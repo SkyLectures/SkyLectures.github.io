@@ -15,8 +15,8 @@ qna: false
 {:toc}
 
 
-> Seokhwan Yang
-{: .about-quote}
+> <span style="color: #09610c; font-weight: bold; font-size: 2rem;">Seokhwan Yang</span>
+{: .green-quote}
 
 ### Affiliation: CEO / Principal, AiDALab (2020–Present)
 
