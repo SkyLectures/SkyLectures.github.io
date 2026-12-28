@@ -14,9 +14,8 @@ qna: false
 * toc
 {:toc}
 
-
-> 양석환
-{: .about-quote}
+> <span style="color: #09610c; font-weight: bold; font-size: 2rem;">양 석 환</span>
+{: .green-quote}
 
 ### 소속: AiDALab 대표 (2020년~현재)
 

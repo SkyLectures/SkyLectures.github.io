@@ -266,6 +266,13 @@ blockquote {
         background-color: #faeddd;
     }        
 
+    &.amber-quote {
+        border: 1px solid #f59e0b;
+        border-right: 5px solid #92400e;
+        border-bottom: 2px solid #92400e;
+        background-color: #fef3c7;
+    }        
+
     &.green-quote {
         border: 1px solid #91ebb3;
         border-left: 5px solid #91ebb3;
