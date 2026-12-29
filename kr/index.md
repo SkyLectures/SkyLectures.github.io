@@ -46,7 +46,7 @@ qna: false
 <div class="split-content">
 <div class="split-content-element" markdown="1">
 <span class="split-content-title-green">2026년 강의/멘토링 일정</span>
-- <span class="str-btn str-btn--status str-btn--ready">준비</span> [(12.29~31, 2027.01.04~07) LG AX School: 파이썬 기초 파트(52H)](/{{page.lang}}/history/2026-12-29_lg-ax-school-python)
+- <span class="str-btn str-btn--status str-btn--progress">진행</span> [(12.29~31, 2027.01.04~07) LG AX School: 파이썬 기초 파트(52H)](/{{page.lang}}/history/2026-12-29_lg-ax-school-python)
 - <span class="str-btn str-btn--status str-btn--done">완료</span> [(12.01~04) 사무자동화 AI 리터러시 + 제조AI 기초 교육(30H)](/{{page.lang}}/history/2026-12-01_hrdk-ai-literacy-and-manufaturing-ai)
 - <span class="str-btn str-btn--status str-btn--done">완료</span> [(11.09~11) 제조 산업과 AI 활용: 일반6차(21H)](/{{page.lang}}/history/2026-11-09-KPC_ManufaturingAi)
 - <span class="str-btn str-btn--status str-btn--done">완료</span> [(10.26~28) 사업재편을 위한 AI 전환 전략 + 과제발굴 2차(18H)](/{{page.lang}}/history/2026-10-26-KPC_ManufaturingAi)
