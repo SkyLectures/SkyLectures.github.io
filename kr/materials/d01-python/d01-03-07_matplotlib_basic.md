@@ -1,13 +1,13 @@
 ---
 layout: page
 lang: kr
-permalink: /materials/d01-01-07_matplotlib
+permalink: /kr/materials/d01-03-07_matplotlib_basic
 title: "Matplotlib"
 description: >-
     파이썬의 외부 라이브러리 중 그래프 처리를 위해 가장 흔희 사용되는 Matplotlib 라이브러리에 대하여 살펴봅니다.
 hide_description: false
 categories: [materials, python]
-tags: [basic]
+tags: [matplotlib]
 recommended_posts: []
 qna: true
 ---

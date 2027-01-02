@@ -93,10 +93,12 @@ qna: false
 
 - **주요 내용: 표 데이터 정제와 집계 (타입 변환, 중복·결측 처리, groupby·pivot)**
 
-- 표 데이터 활용하기
-    - [데이터 타입 변환](/{{page.lang}}/materials/d01-03-04_pandas-data-type-conversion)
-    - [데이터 정제 (중복·결측 처리)](/{{page.lang}}/materials/d01-03-05_pandas-data-cleaning)
-    - [데이터 집계 (groupby·pivot)](/{{page.lang}}/materials/d01-03-06_pandas-data-aggregation)
+- 표 데이터 활용하기 (Pandas)
+    - [데이터 타입 변환](/{{page.lang}}/materials/d01-03-04_pandas-data-type-conversion_basic)
+    - [데이터 정제 (중복·결측 처리)](/{{page.lang}}/materials/d01-03-05_pandas-data-cleaning_basic)
+    - [데이터 집계 (groupby·pivot)](/{{page.lang}}/materials/d01-03-06_pandas-data-aggregation_basic)
+- [그래프 표현하기 (Matplotlib)](/{{page.lang}}/materials/d01-03-07_matplotlib_basic)
+
 
 
 <br>
